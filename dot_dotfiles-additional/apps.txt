@@ -24,6 +24,7 @@ ffmpeg
 cloc
 tree
 chezmoi
+mise
 
 desktop apps:
 
