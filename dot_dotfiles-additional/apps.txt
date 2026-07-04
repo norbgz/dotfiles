@@ -1,0 +1,31 @@
+cli tools:
+
+zoxide
+fd
+ripgrep
+yazi
+jq
+tldr
+fzf
+bat
+duf
+btop
+vim
+fastfetch
+eza
+starship
+git
+clamav
+gh
+grex
+httpie
+xxd
+ffmpeg
+cloc
+tree
+chezmoi
+
+desktop apps:
+
+bruno
+openrgb
