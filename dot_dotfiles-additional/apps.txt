@@ -26,6 +26,9 @@ tree
 chezmoi
 mise
 tmux
+zellij
+lazygit
+lazydocker
 
 desktop apps:
 
