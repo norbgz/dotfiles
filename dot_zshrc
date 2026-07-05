@@ -8,9 +8,11 @@ bindkey -v
 # The following lines were added by compinstall
 zstyle :compinstall filename '/home/guzillo/.zshrc'
 
-autoload -Uz compinit
-compinit
 # End of lines added by compinstall
 #
 
 eval "$(starship init zsh)"
+source /usr/share/zsh/plugins/zsh-autocomplete/zsh-autocomplete.plugin.zsh
+source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh
+source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
