@@ -19,4 +19,4 @@ source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zs
 eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
 
-alias cd="zoxide"
+alias cd="z"
