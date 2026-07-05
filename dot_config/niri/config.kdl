@@ -661,8 +661,8 @@ layer-rule {
 /* Apps: blur them all without xray so it looks more realistic. */
 window-rule {
   background-effect {
-    blur true
-    xray false
+	  blur true
+	  xray false
   }
 }
 
