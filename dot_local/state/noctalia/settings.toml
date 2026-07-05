@@ -47,7 +47,7 @@ source = "builtin"
 wallpaper_scheme = "soft"
 
     [theme.templates]
-    builtin_ids = [ "ghostty", "niri" ]
+    builtin_ids = [ "gtk3", "gtk4", "ghostty", "niri", "qt" ]
     enable_community_templates = false
 
 [wallpaper.default]
