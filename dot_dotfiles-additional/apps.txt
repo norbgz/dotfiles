@@ -25,6 +25,7 @@ cloc
 tree
 chezmoi
 mise
+tmux
 
 desktop apps:
 
