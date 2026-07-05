@@ -29,6 +29,7 @@ tmux
 zellij
 lazygit
 lazydocker
+docker
 
 desktop apps:
 
