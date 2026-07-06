@@ -51,13 +51,13 @@ wallpaper_scheme = "soft"
     enable_community_templates = false
 
 [wallpaper.default]
-path = "/home/guzillo/Pictures/Wallpapers/makima.jpg"
+path = "/home/guzillo/Pictures/Wallpapers/makima-2.png"
 
 [wallpaper.last]
-path = "/home/guzillo/Pictures/Wallpapers/makima.jpg"
+path = "/home/guzillo/Pictures/Wallpapers/makima-2.png"
 
 [wallpaper.monitors.DP-2]
-path = "/home/guzillo/Pictures/Wallpapers/makima.jpg"
+path = "/home/guzillo/Pictures/Wallpapers/makima-2.png"
 
 [widget.media]
 album_art_only = true
