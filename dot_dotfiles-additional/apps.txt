@@ -22,7 +22,6 @@ httpie
 xxd
 ffmpeg
 cloc
-tree
 chezmoi
 mise
 tmux
