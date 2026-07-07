@@ -8,6 +8,10 @@ bindkey -v
 # The following lines were added by compinstall
 zstyle :compinstall filename '/home/guzillo/.zshrc'
 
+autoload -Uz compinit
+compinit
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}' 
+
 # End of lines added by compinstall
 #
 
@@ -16,9 +20,6 @@ eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
 eval "$(zellij setup --generate-auto-start zsh)"
 
-source /usr/share/zsh/plugins/zsh-autocomplete/zsh-autocomplete.plugin.zsh
-source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh
-source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
 function y() {
 	local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
@@ -28,3 +29,9 @@ function y() {
 	command rm -f -- "$tmp"
 }
 
+alias ls=eza
+alias cat=bat
+
+source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh
+# Always at the end
+source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
