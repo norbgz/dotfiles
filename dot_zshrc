@@ -18,8 +18,6 @@ zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
 source <(fzf --zsh)
 eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
-eval "$(zellij setup --generate-auto-start zsh)"
-
 
 function y() {
 	local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
