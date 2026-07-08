@@ -28,6 +28,7 @@ tmux
 zellij
 lazygit
 lazydocker
+nvim
 
 desktop apps:
 
