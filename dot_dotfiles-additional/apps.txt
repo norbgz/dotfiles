@@ -51,6 +51,11 @@ loupe
 papers
 firefox
 steam
+grim 
+satty 
+slurp
+wl-clipboard
+
 # aur
 intellij-idea-ultimate-edition
 
