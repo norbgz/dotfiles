@@ -1,6 +1,7 @@
 packages:
   arch:
     pacman:
+      - ly
       - niri
       - xdg-desktop-portal-gtk
       - xdg-desktop-portal-gnome
