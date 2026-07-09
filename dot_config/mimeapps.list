@@ -1,7 +1,0 @@
-[Default Applications]
-x-scheme-handler/discord=vesktop.desktop
-x-scheme-handler/jetbrains=jetbrainsd.desktop
-image/jpeg=org.gnome.Loupe.desktop
-image/png=org.gnome.Loupe.desktop
-application/pdf=org.gnome.Papers.desktop
-text/plain=nvim.desktop
