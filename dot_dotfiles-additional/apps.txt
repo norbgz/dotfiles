@@ -1,5 +1,19 @@
-cli tools:
-
+ly
+niri
+xdg-desktop-portal-gtk
+swayidle
+mako
+xdg-desktop-portal-gnome
+gnome-keyring
+nautilus
+polkit-kde-agent
+xwayland-satellite
+noctalia
+obs-studio
+isoimagewriter
+qbittorrent
+ghostty
+spotify-launcher
 zoxide
 fd
 ripgrep
@@ -29,8 +43,14 @@ zellij
 lazygit
 lazydocker
 nvim
-
-desktop apps:
-
-bruno
 openrgb
+discord
+libreoffice-still
+mpv
+loupe
+papers
+firefox
+steam
+# aur
+intellij-idea-ultimate-edition
+
