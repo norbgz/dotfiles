@@ -67,3 +67,6 @@ show_label = false
 
 [widget.volume]
 show_label = false
+
+[nightlight]
+enabled = true
