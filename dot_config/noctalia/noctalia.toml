@@ -70,3 +70,7 @@ show_label = false
 
 [nightlight]
 enabled = true
+force = false
+
+temperature_day   = 6500       
+temperature_night = 4800      
