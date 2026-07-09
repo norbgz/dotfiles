@@ -55,6 +55,7 @@ grim
 satty 
 slurp
 wl-clipboard
+cliphist
 
 # aur
 intellij-idea-ultimate-edition

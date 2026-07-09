@@ -1,0 +1,8 @@
+{{ if eq .chezmoi.os "linux" -}}
+#!/bin/bash
+
+sudo pacman -S --needed \
+{{ range .packages.arch.pacman -}}
+    {{ . }} \
+{{ end -}}
+{{ end -}}
