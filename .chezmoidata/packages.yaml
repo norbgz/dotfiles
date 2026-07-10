@@ -1,6 +1,7 @@
 packages:
   arch:
     pacman:
+      - swaylock
       - swaync
       - ly
       - niri
