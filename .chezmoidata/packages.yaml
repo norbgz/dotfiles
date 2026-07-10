@@ -1,11 +1,11 @@
 packages:
   arch:
     pacman:
+      - swaync
       - ly
       - niri
       - xdg-desktop-portal-gtk
       - xdg-desktop-portal-gnome
-      - mako
       - gnome-keyring
       - nautilus
       - polkit-kde-agent
