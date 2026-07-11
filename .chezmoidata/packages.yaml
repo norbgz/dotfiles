@@ -1,6 +1,7 @@
 packages:
   arch:
     pacman:
+      - gamescope
       - swaylock
       - swaync
       - ly
