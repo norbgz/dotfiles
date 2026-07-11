@@ -76,7 +76,26 @@ temperature_day   = 6500
 temperature_night = 4800      
 
 [keybinds]
-up = ["up", "ctrl+p", "k"]
-down = ["down", "ctrl+n", "j"]
-left = ["left", "h"]
-right = ["right", "l"]
+up = [
+    "up",
+    "k",
+    "ctrl+p",
+]
+
+down = [
+    "down",
+    "j",
+    "ctrl+n",
+]
+
+left = [
+    "left",
+    "h",
+]
+
+right = [
+    "right",
+    "l",
+]
+
+
