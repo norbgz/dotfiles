@@ -29,7 +29,6 @@ function y() {
 
 alias ls=eza
 alias cat=bat
-alias pkgs='nvim ~/.local/share/chezmoi/.chezmoidata/packages.yaml'
 
 source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh
 # Always at the end
