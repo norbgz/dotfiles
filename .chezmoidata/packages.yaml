@@ -1,6 +1,7 @@
 packages:
   arch:
     pacman:
+      - gimp
       - gamescope
       - swaylock
       - swaync
@@ -46,6 +47,7 @@ packages:
       - tmux
       - lazygit
       - lazydocker
+      - docker
       - openrgb
       - discord
       - libreoffice-still
