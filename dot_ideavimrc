@@ -31,15 +31,16 @@ nnoremap <Leader>en :action EditSourceInNewWindow<CR>
 " to fix
 nnoremap <Leader>n :action NextWindow<CR>
 
-nnoremap <Leader>q :action CloseContent<CR>
-nnoremap <Leader>qa :action CloseAllEditors<CR>
+nnoremap <Leader>w :action CloseContent<CR>
+nnoremap <Leader>wa :action CloseAllEditors<CR>
 
 set ideajoin
 set idearefactormode=keep
 
 " plugins
 set VimEverywhere
-Plug 'easymotion/vim-easymotion'
+set easymotion
+
 map <Leader>F <Plug>(easymotion-s)
 map <Leader>f <Plug>(easymotion-f)
 
