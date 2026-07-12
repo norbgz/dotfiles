@@ -5,7 +5,6 @@ packages:
       - hyperfine
       - dust
       - duf
-      - gimp
       - gamescope
       - swaylock
       - swaync
