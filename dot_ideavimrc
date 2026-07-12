@@ -10,6 +10,7 @@ set VimEverywhere
 set easymotion
 set which-key
 set NERDTree
+set surround
 
 " IdeaVim configuration
 nnoremap <leader>ve :e ~/.ideavimrc<CR>
@@ -58,6 +59,8 @@ vnoremap <leader>c :action CommentByLineComment<CR>
 nnoremap <leader>r :action Refactorings.QuickListPopupAction<CR>
 nnoremap <Leader>= :action ReformatCode<CR>
 nnoremap <leader>o :action OptimizeImports<CR>
+nnoremap go o<Esc>
+nnoremap gk O<Esc>
 
 " Navigation and search
 nnoremap <c-g> :action RecentFiles<CR>
