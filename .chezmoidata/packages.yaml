@@ -1,6 +1,7 @@
 packages:
   arch:
     pacman:
+      - hyperfine
       - dust
       - duf
       - gimp
