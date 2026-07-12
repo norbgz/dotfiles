@@ -369,7 +369,7 @@ binds {
     Mod+S hotkey-overlay-title="Run an Application: noctalia launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
     Mod+E hotkey-overlay-title="Open a File Manager: yazi" {spawn "ghostty" "-e" "yazi"; }
-    Mod+B hotkey-overlay-title="Open a browser: Firefox" {spawn "firefox"; }
+    Mod+B hotkey-overlay-title="Open a browser: chromium" {spawn "chromium"; }
     
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.
