@@ -64,3 +64,5 @@ packages:
       - slurp
       - wl-clipboard
       - cliphist
+      - zsh-autosuggestions
+      - zsh-syntax-highlighting
