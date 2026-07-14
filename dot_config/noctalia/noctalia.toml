@@ -41,7 +41,6 @@ media = false
 
 [theme]
 builtin = "Catppuccin"
-community_palette = "Oxocarbon"
 mode = "dark"
 source = "builtin"
 wallpaper_scheme = "soft"
@@ -97,13 +96,3 @@ right = [
     "right",
     "l",
 ]
-
-[idle.behavior.lock]
-timeout = 1200
-action = "lock"
-enabled = false             # explicitly disabled in the default config
-
-[idle.behavior.screen-off]
-timeout = 1260
-action = "screen_off"       # turns monitors off, and back on when you return
-enabled = true             # explicitly disabled in the default config
