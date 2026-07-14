@@ -1,6 +1,7 @@
 packages:
   arch:
     pacman:
+      - fuzzel
       - firejail
       - hyperfine
       - dust
