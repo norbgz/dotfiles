@@ -73,26 +73,3 @@ force = false
 
 temperature_day   = 6500       
 temperature_night = 4800      
-
-[keybinds]
-up = [
-    "up",
-    "k",
-    "ctrl+p",
-]
-
-down = [
-    "down",
-    "j",
-    "ctrl+n",
-]
-
-left = [
-    "left",
-    "h",
-]
-
-right = [
-    "right",
-    "l",
-]
