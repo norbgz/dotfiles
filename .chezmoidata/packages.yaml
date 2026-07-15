@@ -1,6 +1,7 @@
 packages:
   arch:
     pacman:
+      - ttf-jetbrains-mono-nerd
       - fuzzel
       - firejail
       - hyperfine
