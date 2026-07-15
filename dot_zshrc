@@ -30,6 +30,11 @@ function y() {
 
 alias pkgs='nvim ~/.local/share/chezmoi/.chezmoidata/packages.yaml'
 alias ls='eza'
+alias cz='chezmoi'
+alias czs='chezmoi status'
+alias czr='chezmoi re-add --interactive'
+alias cza='chezmoi add'
+alias czc='chezmoi cd'
 
 source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh
 # Always at the end
