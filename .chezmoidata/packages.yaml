@@ -1,7 +1,9 @@
 packages:
   arch:
     pacman:
+      # pipewire was missing this
       - rtkit
+      # this is for noctalia brightness control
       - ddcutil
       - git
       - ttf-jetbrains-mono-nerd
@@ -10,7 +12,6 @@ packages:
       - hyperfine
       - dust
       - duf
-      - gamescope
       - swaylock
       - swayidle
       - swaync
@@ -20,7 +21,9 @@ packages:
       - xdg-desktop-portal-gnome
       - gnome-keyring
       - nautilus
+      # auth agent for niri
       - polkit-kde-agent
+      # for niri x11 handling
       - xwayland-satellite
       - noctalia
       - obs-studio
@@ -65,9 +68,11 @@ packages:
       - papers
       - chromium
       - steam
+      # this is pipeline for screenshots
       - grim
       - satty
       - slurp
+      #
       - wl-clipboard
       - cliphist
       - zsh-autosuggestions
