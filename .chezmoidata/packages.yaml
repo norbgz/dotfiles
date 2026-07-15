@@ -3,114 +3,104 @@ packages:
     pacman:
 
       # =========================
-      # System / Wayland dependencies
+      # System / Wayland
       # =========================
-      # pipewire realtime scheduling
-      - rtkit
 
-      # Noctalia brightness control
-      - ddcutil
-
-      # Wayland clipboard
-      - wl-clipboard
-
-      # Screenshots
-      - grim
-      - slurp
-      - satty
-
-      # Clipboard history
-      - cliphist
+      - rtkit                    # PipeWire: enables realtime audio scheduling
+      - ddcutil                  # Control monitor brightness via DDC/CI (used by Noctalia)
+      - wl-clipboard             # Wayland clipboard tools (wl-copy, wl-paste)
+      - grim                     # Wayland screenshot utility
+      - slurp                    # Select screen regions (usually used with grim)
+      - satty                    # Screenshot annotation/editing tool
+      - cliphist                 # Clipboard history manager for Wayland
 
 
       # =========================
       # Niri
       # =========================
-      - niri
-      - xdg-desktop-portal-gtk
-      - xdg-desktop-portal-gnome
-      - gnome-keyring
-      - polkit-kde-agent
-      - xwayland-satellite
 
-      # Login manager
-      - ly
+      - niri                     # Wayland compositor/window manager
+      - xdg-desktop-portal-gtk   # GTK desktop portal (file dialogs, app integration)
+      - xdg-desktop-portal-gnome # GNOME portal (screen sharing, desktop integration)
+      - gnome-keyring            # Secure storage for passwords, tokens, SSH keys
+      - polkit-kde-agent         # GUI authentication agent for privileged actions
+      - xwayland-satellite       # Runs X11 applications on Niri
 
-      # File manager
-      - nautilus
-
-      # Desktop shell
-      - noctalia
-
-      # Notifications / idle / lock
-      - swaync
-      - swayidle
-      - swaylock
+      - ly                       # Display manager / graphical login
+      - nautilus                 # File manager
+      - noctalia                 # Desktop shell, widgets and system UI
+      - swaync                   # Notification daemon
+      - swayidle                 # Idle management (lock, screen off, etc.)
+      - swaylock                 # Screen locker
 
 
       # =========================
-      # Applications
+      # GUI Applications
       # =========================
-      - obs-studio
-      - isoimagewriter
-      - qbittorrent
-      - ghostty
-      - spotify-launcher
-      - firejail
-      - discord
-      - libreoffice-still
-      - mpv
-      - loupe
-      - papers
-      - chromium
-      - steam
-      - openrgb
+
+      - obs-studio               # Screen recording and streaming
+      - isoimagewriter           # Write ISO images to USB drives
+      - qbittorrent              # Torrent client
+      - ghostty                  # Terminal emulator
+      - spotify-launcher         # Spotify client launcher
+      - firejail                 # Application sandboxing
+      - discord                  # Communication app
+      - libreoffice-still        # Office suite
+      - mpv                      # Media player
+      - loupe                    # Image viewer
+      - papers                   # PDF viewer
+      - chromium                 # Web browser
+      - steam                    # Gaming platform
+      - openrgb                  # RGB hardware control
 
 
       # =========================
-      # CLI tools
+      # CLI / Development Tools
       # =========================
-      - git
-      - hyperfine
-      - dust
-      - duf
-      - zoxide
-      - fd
-      - ripgrep
-      - yazi
-      - jq
-      - tldr
-      - fzf
-      - bat
-      - btop
-      - vim
-      - neovim
-      - fastfetch
-      - eza
-      - starship
-      - clamav
-      - github-cli
-      - grex
-      - httpie
-      - xxd
-      - ffmpeg
-      - cloc
-      - chezmoi
-      - mise
-      - tmux
-      - lazygit
-      - lazydocker
-      - docker
+
+      - git                      # Version control system
+      - hyperfine                # Command-line benchmarking tool
+      - dust                     # Modern alternative to du (disk usage)
+      - duf                      # Modern disk usage viewer
+      - zoxide                   # Smarter cd command
+      - fd                       # Modern alternative to find
+      - ripgrep                  # Fast grep alternative
+      - yazi                     # Terminal file manager
+      - jq                       # Command-line JSON processor
+      - tldr                     # Simplified command documentation
+      - fzf                      # Fuzzy finder
+      - bat                      # Modern cat replacement
+      - btop                     # System resource monitor
+      - vim                      # Text editor
+      - neovim                   # Modern Vim-based editor
+      - fastfetch                # System information tool
+      - eza                      # Modern ls replacement
+      - starship                 # Shell prompt
+      - clamav                   # Antivirus scanner
+      - github-cli               # GitHub command-line interface
+      - grex                     # Regex generator
+      - httpie                   # User-friendly HTTP/API client
+      - xxd                      # Hex dump utility
+      - ffmpeg                  # Audio/video processing toolkit
+      - cloc                     # Count lines of code
+      - chezmoi                  # Dotfiles manager
+      - mise                     # Tool/runtime version manager
+      - tmux                     # Terminal multiplexer
+      - lazygit                  # Terminal UI for Git
+      - lazydocker               # Terminal UI for Docker
+      - docker                   # Container platform
 
 
       # =========================
       # Shell
       # =========================
-      - zsh-autosuggestions
-      - zsh-syntax-highlighting
+
+      - zsh-autosuggestions       # Suggest commands from shell history
+      - zsh-syntax-highlighting  # Syntax highlighting for ZSH
 
 
       # =========================
       # Fonts
       # =========================
-      - ttf-jetbrains-mono-nerd
+
+      - ttf-jetbrains-mono-nerd   # Programming font with Nerd Font icons
