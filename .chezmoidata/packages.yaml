@@ -1,36 +1,79 @@
 packages:
   arch:
     pacman:
-      # pipewire was missing this
+
+      # =========================
+      # System / Wayland dependencies
+      # =========================
+      # pipewire realtime scheduling
       - rtkit
-      # this is for noctalia brightness control
+
+      # Noctalia brightness control
       - ddcutil
-      - git
-      - ttf-jetbrains-mono-nerd
-      - fuzzel
-      - firejail
-      - hyperfine
-      - dust
-      - duf
-      - swaylock
-      - swayidle
-      - swaync
-      - ly
+
+      # Wayland clipboard
+      - wl-clipboard
+
+      # Screenshots
+      - grim
+      - slurp
+      - satty
+
+      # Clipboard history
+      - cliphist
+
+
+      # =========================
+      # Niri
+      # =========================
       - niri
       - xdg-desktop-portal-gtk
       - xdg-desktop-portal-gnome
       - gnome-keyring
-      - nautilus
-      # auth agent for niri
       - polkit-kde-agent
-      # for niri x11 handling
       - xwayland-satellite
+
+      # Login manager
+      - ly
+
+      # File manager
+      - nautilus
+
+      # Desktop shell
       - noctalia
+
+      # Notifications / idle / lock
+      - swaync
+      - swayidle
+      - swaylock
+
+
+      # =========================
+      # Applications
+      # =========================
       - obs-studio
       - isoimagewriter
       - qbittorrent
       - ghostty
       - spotify-launcher
+      - firejail
+      - discord
+      - libreoffice-still
+      - mpv
+      - loupe
+      - papers
+      - chromium
+      - steam
+      - openrgb
+
+
+      # =========================
+      # CLI tools
+      # =========================
+      - git
+      - hyperfine
+      - dust
+      - duf
       - zoxide
       - fd
       - ripgrep
@@ -39,14 +82,12 @@ packages:
       - tldr
       - fzf
       - bat
-      - duf
       - btop
       - vim
       - neovim
       - fastfetch
       - eza
       - starship
-      - git
       - clamav
       - github-cli
       - grex
@@ -60,20 +101,16 @@ packages:
       - lazygit
       - lazydocker
       - docker
-      - openrgb
-      - discord
-      - libreoffice-still
-      - mpv
-      - loupe
-      - papers
-      - chromium
-      - steam
-      # this is pipeline for screenshots
-      - grim
-      - satty
-      - slurp
-      #
-      - wl-clipboard
-      - cliphist
+
+
+      # =========================
+      # Shell
+      # =========================
       - zsh-autosuggestions
       - zsh-syntax-highlighting
+
+
+      # =========================
+      # Fonts
+      # =========================
+      - ttf-jetbrains-mono-nerd
