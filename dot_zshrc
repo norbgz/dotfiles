@@ -33,8 +33,10 @@ alias ls='eza'
 alias cz='chezmoi'
 alias czs='chezmoi status'
 alias czr='chezmoi re-add --interactive'
-alias cza='chezmoi add'
+alias czad='chezmoi add'
+alias czap='chezmoi apply'
 alias czc='chezmoi cd'
+alias czd='chezmoi diff'
 
 source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh
 # Always at the end
