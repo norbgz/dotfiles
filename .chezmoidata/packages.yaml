@@ -1,6 +1,7 @@
 packages:
   arch:
     pacman:
+      - ddcutil
       - git
       - ttf-jetbrains-mono-nerd
       - fuzzel
