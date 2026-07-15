@@ -44,7 +44,7 @@
             "url": "https://leetcode.com/"
          }, {
             "date_added": "13424460146000000",
-            "date_last_used": "0",
+            "date_last_used": "13428579185010255",
             "guid": "1a864b41-55b9-44a4-bdc1-09651d9338c4",
             "id": "10",
             "name": "Spring Boot",
@@ -52,7 +52,7 @@
             "url": "https://spring.io/projects/spring-boot"
          }, {
             "date_added": "13424460146000000",
-            "date_last_used": "0",
+            "date_last_used": "13428579180403554",
             "guid": "7cd8d40c-6343-4bb5-9ded-ba30f7fb2916",
             "id": "11",
             "name": "db diagrams",
@@ -403,7 +403,7 @@
             "type": "folder"
          }, {
             "date_added": "13428578405178553",
-            "date_last_used": "0",
+            "date_last_used": "13428580217716325",
             "guid": "6700b1ba-a1ef-4a0f-8e25-cf6f0646f7cd",
             "id": "61",
             "meta_info": {
