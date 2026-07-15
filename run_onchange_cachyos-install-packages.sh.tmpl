@@ -4,5 +4,12 @@
 sudo pacman -S --needed \
 {{ range .packages.arch.pacman -}}
     {{ . }} \
-{{ end -}}
-{{ end -}}
+{{ end }}
+
+{{ if .packages.arch.aur -}}
+yay -S --needed \
+{{ range .packages.arch.aur -}}
+    {{ . }} \
+{{ end }}
+{{ end }}
+{{ end }}

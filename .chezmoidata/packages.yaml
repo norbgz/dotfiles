@@ -13,6 +13,7 @@ packages:
       - slurp                    # Select screen regions (usually used with grim)
       - satty                    # Screenshot annotation/editing tool
       - cliphist                 # Clipboard history manager for Wayland
+      - yay-bin                  # Aur helper
 
 
       # =========================
@@ -43,7 +44,6 @@ packages:
       - qbittorrent              # Torrent client
       - ghostty                  # Terminal emulator
       - spotify-launcher         # Spotify client launcher
-      - firejail                 # Application sandboxing
       - discord                  # Communication app
       - libreoffice-still        # Office suite
       - mpv                      # Media player
@@ -81,7 +81,7 @@ packages:
       - grex                     # Regex generator
       - httpie                   # User-friendly HTTP/API client
       - xxd                      # Hex dump utility
-      - ffmpeg                  # Audio/video processing toolkit
+      - ffmpeg                   # Audio/video processing toolkit
       - cloc                     # Count lines of code
       - chezmoi                  # Dotfiles manager
       - mise                     # Tool/runtime version manager
@@ -104,3 +104,5 @@ packages:
       # =========================
 
       - ttf-jetbrains-mono-nerd   # Programming font with Nerd Font icons
+    aur:
+      - intellij-idea-ultimate-edition # idea ide
