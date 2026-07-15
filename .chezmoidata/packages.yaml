@@ -1,6 +1,7 @@
 packages:
   arch:
     pacman:
+      - rtkit
       - ddcutil
       - git
       - ttf-jetbrains-mono-nerd
