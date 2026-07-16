@@ -47,6 +47,7 @@ packages:
       - qt5-wayland
       - qt6-wayland
       # - ttf-jetbrains-mono-nerd # At least one font is necessary (like sans-serify)
+      - hyprpicker # color picker
       # =========================
       # GUI Applications
       # =========================
