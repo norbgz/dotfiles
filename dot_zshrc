@@ -31,6 +31,8 @@ function y() {
 alias pkgs='nvim ~/.local/share/chezmoi/.chezmoidata/packages.yaml'
 alias ls='eza'
 alias ch='chezmoi'
+alias n='nvim'
+alias t='tmux'
 
 source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh
 # Always at the end
