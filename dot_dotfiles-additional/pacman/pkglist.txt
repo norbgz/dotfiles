@@ -2,7 +2,6 @@ accountsservice
 alsa-firmware
 alsa-plugins
 alsa-utils
-ansible
 awesome-terminal-fonts
 base
 base-devel
@@ -176,7 +175,6 @@ sof-firmware
 spotify-launcher
 starship
 steam
-stow
 sudo
 swayidle
 swaylock
