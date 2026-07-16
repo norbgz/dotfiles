@@ -4,6 +4,7 @@
 
   tasks:
     - import_tasks: tasks/keyd.yml
+    - import_tasks: tasks/pacman-hooks.yml
 
   handlers:
     - import_tasks: tasks/handlers.yml
