@@ -1,10 +1,10 @@
 {
-   "checksum": "d2fed430d70512a28b3ba8c286762271",
+   "checksum": "c68902390e2e89e0bdff0ae448da37cc",
    "roots": {
       "bookmark_bar": {
          "children": [ {
             "date_added": "13424460146000000",
-            "date_last_used": "13428673634514028",
+            "date_last_used": "13428681158776772",
             "guid": "ffda7d79-256b-4689-8e71-413e19e546b2",
             "id": "5",
             "name": "YouTube",
@@ -84,7 +84,7 @@
             "url": "https://keep.google.com/"
          }, {
             "date_added": "13427901898000000",
-            "date_last_used": "13428676391352211",
+            "date_last_used": "13428684331311976",
             "guid": "9ce18255-ec13-4919-80e5-6ffaebde3f0b",
             "id": "15",
             "name": "Tasks",
@@ -130,10 +130,21 @@
             "name": "drawsql",
             "type": "url",
             "url": "https://drawsql.app/diagrams"
+         }, {
+            "date_added": "13428681391433044",
+            "date_last_used": "13428683915757635",
+            "guid": "99f85d76-70f1-4641-aeee-1a25456faeb3",
+            "id": "63",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "System maintenance - ArchWiki",
+            "type": "url",
+            "url": "https://wiki.archlinux.org/title/System_maintenance"
          } ],
          "date_added": "13428347085430563",
          "date_last_used": "0",
-         "date_modified": "13428604635258780",
+         "date_modified": "13428681391433044",
          "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
          "id": "1",
          "name": "Bookmarks bar",
