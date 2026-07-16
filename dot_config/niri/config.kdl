@@ -620,7 +620,7 @@ binds {
     // Mod+Space       { switch-layout "next"; }
     // Mod+Shift+Space { switch-layout "prev"; }
 
-    Mod+P { spawn-sh "grim -g \"$(slurp)\" - | satty --filename -"; }  
+    Mod+P { screenshot show-pointer=false; }
     // Ctrl+Print { screenshot-screen; }
     // Alt+Print { screenshot-window; }
 

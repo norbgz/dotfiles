@@ -9,9 +9,6 @@ packages:
       - rtkit                    # PipeWire: enables realtime audio scheduling
       - ddcutil                  # Control monitor brightness via DDC/CI (used by Noctalia)
       - wl-clipboard             # Wayland clipboard tools (wl-copy, wl-paste)
-      - grim                     # Screenshot util
-      - slurp                    # Selection for screenshot util
-      - satty                    # Adnotation util
       - cliphist                 # Clipboard history manager for Wayland
       - yay-bin                  # Aur helper
       - bluetui                  # Tui for bluetooth management
