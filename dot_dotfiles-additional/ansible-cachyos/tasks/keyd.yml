@@ -1,0 +1,14 @@
+- name: Install keyd configuration
+  copy: 
+    src: keyd.conf
+    dest: /etc/keyd/keyd.conf
+    owner: root
+    group: root
+    mode: "0644"
+  notify:
+    - Restart keyd
+- name: Enable keyd service
+  systemd:
+    name: keyd
+    enabled: true
+    state: started

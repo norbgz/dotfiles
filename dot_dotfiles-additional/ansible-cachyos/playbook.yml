@@ -1,0 +1,10 @@
+- hosts: localhost
+  become: true
+
+
+  tasks:
+    - import_tasks: tasks/keyd.yml
+
+  handlers:
+    - import_tasks: tasks/handlers.yml
+
