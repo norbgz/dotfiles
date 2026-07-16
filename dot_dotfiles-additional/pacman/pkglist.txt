@@ -2,7 +2,6 @@ accountsservice
 alsa-firmware
 alsa-plugins
 alsa-utils
-ansible-core
 awesome-terminal-fonts
 base
 base-devel
