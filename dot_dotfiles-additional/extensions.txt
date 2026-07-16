@@ -1,6 +1,0 @@
-ublock origin lite
-bitwarden
-dark-reader
-sponsor-block
-youtube enhancer
-7tv
