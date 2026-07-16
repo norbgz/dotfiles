@@ -14,6 +14,7 @@ packages:
       - satty                    # Screenshot annotation/editing tool
       - cliphist                 # Clipboard history manager for Wayland
       - yay-bin                  # Aur helper
+      - bluetui                  # Tui for bluetooth management
 
 
       # =========================
@@ -33,8 +34,21 @@ packages:
       - swaync                   # Notification daemon
       - swayidle                 # Idle management (lock, screen off, etc.)
       - swaylock                 # Screen locker
+      
 
-
+      # =========================
+      # Hyprland
+      # =========================
+      - hyprland                 # Compositor (to configure)
+      # - swaync
+      # - pipewire
+      # - wireplumber
+      - xdg-desktop-portal-hyprland
+      # - xdg-desktop-portal-gtk
+      - hyprpolkitagent
+      - qt5-wayland
+      - qt6-wayland
+      # - ttf-jetbrains-mono-nerd # At least one font is necessary (like sans-serify)
       # =========================
       # GUI Applications
       # =========================
