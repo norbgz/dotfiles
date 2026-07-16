@@ -276,8 +276,7 @@ hl.bind(mainMod .. " + S", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd('cliphist list | fuzzel --dmenu --with-nth 2 | cliphist decode | wl-copy'))
 hl.bind(mainMod .. " + O", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + U", hl.dsp.layout("togglesplit"))    -- dwindle only
-hl.bind(mainMod .. " + P" , hl.dsp.exec_cmd('flameshot gui --clipboard'))
-hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd('flameshot full --clipboard --path ~/Pictures/Screenshots'))
+hl.bind(mainMod .. " + P" , hl.dsp.exec_cmd('grim -g \"$(slurp)\" - | satty --filename -'))
 
 
 -- Move focus with mainMod + arrow keys
