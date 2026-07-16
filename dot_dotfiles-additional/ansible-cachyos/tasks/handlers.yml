@@ -1,4 +1,0 @@
-- name: Restart keyd
-  systemd:
-    name: keyd
-    state: restarted
