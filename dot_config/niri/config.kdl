@@ -613,7 +613,7 @@ binds {
     // Mod+Space       { switch-layout "next"; }
     // Mod+Shift+Space { switch-layout "prev"; }
 
-    Mod+P { spawn-sh "grim -g \"$(slurp)\" - | satty --filename -"; }  
+    Mod+P { spawn-sh "flameshot gui --clipboard"; }  
     // Ctrl+Print { screenshot-screen; }
     // Alt+Print { screenshot-window; }
 
