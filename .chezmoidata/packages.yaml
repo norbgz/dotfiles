@@ -41,7 +41,7 @@ packages:
       - hyprpicker # color picker
       - hypridle #idling
       - swaylock #lock
-      - gnome-keyring #
+      - gnome-keyring # for ssh-agent systemd service
     
       # =========================
       # GUI Applications
