@@ -128,6 +128,7 @@ mkinitcpio
 modemmanager
 mpv
 mtools
+nautilus
 neovim
 netctl
 networkmanager

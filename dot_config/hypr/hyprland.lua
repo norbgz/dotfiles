@@ -103,7 +103,7 @@ hl.env("SSH_AUTH_SOCK", os.getenv("XDG_RUNTIME_DIR") .. "/gcr/ssh")
 hl.config({
     general = {
         gaps_in  = 5,
-        gaps_out = 20,
+        gaps_out = 12,
 
         border_size = 2,
 
@@ -122,7 +122,7 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 12,
+        rounding       = 8,
         rounding_power = 2,
 
         -- Change transparency of focused and unfocused windows
@@ -200,6 +200,7 @@ hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "
 -- See https://wiki.hypr.land/Configuring/Layouts/Dwindle-Layout/ for more
 hl.config({
     dwindle = {
+	force_split = 1,
         preserve_split = true, -- You probably want this
     },
 })
@@ -215,6 +216,7 @@ hl.config({
 hl.config({
     scrolling = {
         fullscreen_on_one_column = true,
+	direction = "left"
     },
 })
 
@@ -352,35 +354,6 @@ hl.bind("XF86AudioNext",  hl.dsp.exec_cmd("playerctl next"),       { locked = tr
 hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPlay",  hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = true })
-
-hl.bind(mainMod .. " + R", function ()
-    local layouts     = { "scrolling", "dwindle"}
-    local workspace   = hl.get_active_workspace()
-	if hl.get_active_special_workspace() then
-		workspace = hl.get_active_special_workspace()
-	end
-
-    local next_layout = "dwindle"
-
-    if not workspace then
-        return
-    end
-
-    for i = 1, #layouts do
-        if layouts[i] == workspace.tiled_layout then
-            local next_layout_idx = (i % #layouts) + 1
-            next_layout = layouts[next_layout_idx]
-            break
-        end
-    end
-
-	if workspace.special then
-		hl.workspace_rule({ workspace = tostring(workspace.name), layout = next_layout })
-	else
-		hl.workspace_rule({ workspace = tostring(workspace.id), layout = next_layout })
-	end
-end)
-
 
 --------------------------------
 ---- WINDOWS AND WORKSPACES ----
