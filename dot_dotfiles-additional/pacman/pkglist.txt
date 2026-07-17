@@ -71,6 +71,7 @@ github-cli
 glances
 gnome-keyring
 grex
+grim
 gst-libav
 gst-plugin-pipewire
 gst-plugins-bad
@@ -80,6 +81,10 @@ httpie
 hwdetect
 hwinfo
 hyperfine
+hypridle
+hyprland
+hyprpicker
+hyprpolkitagent
 inetutils
 intel-ucode
 isoimagewriter
@@ -111,6 +116,7 @@ lsb-release
 lsscsi
 lvm2
 ly
+mako
 man-db
 man-pages
 matugen
@@ -128,7 +134,6 @@ networkmanager
 networkmanager-openvpn
 nfs-utils
 nilfs-utils
-niri
 noctalia
 noto-fonts
 noto-fonts-cjk
@@ -151,7 +156,6 @@ pipewire-pulse
 pkgfile
 plocate
 plymouth
-polkit-kde-agent
 poppler-glib
 power-profiles-daemon
 pv
@@ -159,7 +163,9 @@ python
 python-defusedxml
 python-packaging
 qbittorrent
+qt5-wayland
 qt6-multimedia-ffmpeg
+qt6-wayland
 realtime-privileges
 rebuild-detector
 reflector
@@ -167,7 +173,9 @@ ripgrep
 rsync
 rtkit
 s-nail
+satty
 sg3_utils
+slurp
 smartmontools
 snapper
 sof-firmware
@@ -175,9 +183,7 @@ spotify-launcher
 starship
 steam
 sudo
-swayidle
 swaylock
-swaync
 sysfsutils
 texinfo
 tldr
@@ -199,16 +205,16 @@ usbutils
 vim
 vlc-plugins-all
 vulkan-icd-loader
+wf-recorder
 wget
 which
 wireplumber
 wl-clipboard
 wpa_supplicant
-xdg-desktop-portal-gnome
+xdg-desktop-portal-hyprland
 xdg-user-dirs
 xfsprogs
 xl2tpd
-xwayland-satellite
 yay-bin
 yazi
 zoxide

@@ -14,24 +14,35 @@ packages:
       - bluetui                  # Tui for bluetooth management
 
 
-      # =========================
-      # Niri
-      # =========================
 
-      - niri                     # Wayland compositor/window manager
-      - xdg-desktop-portal-gtk   # GTK desktop portal (file dialogs, app integration)
-      - xdg-desktop-portal-gnome # GNOME portal (screen sharing, desktop integration)
-      - gnome-keyring            # Secure storage for passwords, tokens, SSH keys
-      - polkit-kde-agent         # GUI authentication agent for privileged actions
-      - xwayland-satellite       # Runs X11 applications on Niri
 
+
+      # =========================
+      # Hyprland
+      # =========================
       - ly                       # Display manager / graphical login
       - nautilus                 # File manager
       - noctalia                 # Desktop shell, widgets and system UI
-      - swaync                   # Notification daemon
-      - swayidle                 # Idle management (lock, screen off, etc.)
-      - swaylock                 # Screen locker
-      
+      - hyprland
+      - mako                    # notification daemon
+      - pipewire
+      - wireplumber             # hyprland list those as screen sharing necessity, although it's probably already installed on arch
+      - xdg-desktop-portal-hyprland # let's programcs communicate with hyprland via dbus
+      - hyprpolkitagent             # for gui apps to take elevated permissions
+      - qt5-wayland
+      - qt6-wayland             # just some libraries for qt
+      # hyprland requires at least one font like sans-serif, which we already have probaby
+      - grim 
+      - slurp # those ase for screenshot, but screensharing hyprland guide recommends it as well
+      - satty # screenshot adnotation
+      - wf-recorder # recording utility
+      - cliphist # clipbaord history manager
+      - wl-clipboard # wayland clipboard tools
+      - hyprpicker # color picker
+      - hypridle #idling
+      - swaylock #lock
+      - gnome-keyring #
+    
       # =========================
       # GUI Applications
       # =========================
@@ -46,7 +57,7 @@ packages:
       - mpv                      # Media player
       - loupe                    # Image viewer
       - papers                   # PDF viewer
-      - chromium                 # Web browser
+      - firefox                 # Web browser
       - steam                    # Gaming platform
       - openrgb                  # RGB hardware control
 
