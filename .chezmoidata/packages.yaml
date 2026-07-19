@@ -5,17 +5,13 @@ packages:
       # =========================
       # System / Wayland
       # =========================
-
+      - firejail                 # Sandboxing 
       - rtkit                    # PipeWire: enables realtime audio scheduling
       - ddcutil                  # Control monitor brightness via DDC/CI (used by Noctalia)
       - wl-clipboard             # Wayland clipboard tools (wl-copy, wl-paste)
       - cliphist                 # Clipboard history manager for Wayland
       - yay-bin                  # Aur helper
       - bluetui                  # Tui for bluetooth management
-
-
-
-
 
       # =========================
       # Hyprland
@@ -60,6 +56,8 @@ packages:
       - firefox                 # Web browser
       - steam                    # Gaming platform
       - openrgb                  # RGB hardware control
+      - obsidian                 # Note taking
+      - drawy                    # Whiteboard
 
 
       # =========================

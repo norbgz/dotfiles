@@ -7,3 +7,6 @@
 [user]
 	email = 152029003+Guzillo@users.noreply.github.com
 	name = Norbert Guź
+[init]
+	default = main
+	defaultBranch = main

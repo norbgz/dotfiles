@@ -22,8 +22,8 @@ nnoremap <c-t> :action ActivateTerminalToolWindow<CR>
 nnoremap <leader>t :action Terminal.OpenInReworkedTerminal<CR>
 
 " Editor splits and tabs
-nnoremap <leader>sv :action SplitVertically<CR>
-nnoremap <leader>sh :action SplitHorizontally<CR>
+nnoremap <leader><bar> :action SplitVertically<CR>
+nnoremap <leader>- :action SplitHorizontally<CR>
 nnoremap <leader>su :action Unsplit<CR>
 nnoremap <leader>sm :action MoveEditorToOppositeTabGroup<CR>
 
@@ -35,8 +35,8 @@ nnoremap <c-k> <c-w>k
 nnoremap <c-l> <c-w>l
 nnoremap <s-Tab> :action PreviousTab<CR>
 nnoremap <Tab> :action NextTab<CR>
-nnoremap <leader>w :action CloseContent<CR>
-nnoremap <leader>W :action CloseAllEditors<CR>
+nnoremap <leader>x :action CloseContent<CR>
+nnoremap <leader>X :action CloseAllEditors<CR>
 nnoremap <Leader>en :action EditSourceInNewWindow<CR>
 
 " Motion and selection

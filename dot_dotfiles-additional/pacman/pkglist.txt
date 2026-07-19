@@ -49,6 +49,7 @@ dmraid
 dnsmasq
 docker
 dosfstools
+drawy
 duf
 dust
 e2fsprogs
@@ -62,6 +63,7 @@ f2fs-tools
 fastfetch
 ffmpegthumbnailer
 firefox
+firejail
 fsarchiver
 fuzzel
 fzf
@@ -144,6 +146,7 @@ nvidia-580xx-dkms
 nvidia-580xx-settings
 nvidia-580xx-utils
 obs-studio
+obsidian
 opencl-nvidia-580xx
 openrgb
 openssh
