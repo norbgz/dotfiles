@@ -59,12 +59,11 @@ hl.on("hyprland.start", function ()
      hl.exec_cmd("wl-paste --type image --watch cliphist store")
      hl.exec_cmd("openrgb --color black")
      hl.exec_cmd("hypridle")
-     hl.exec_cmd(browser, { workspace = "1"})
-     hl.exec_cmd("intellij-idea-ultimate-edition", { workspace = "2" })
-     hl.exec_cmd(terminal, { workspace = "3"})
-     hl.exec_cmd("drawy", { workspace = "4"})
-     hl.exec_cmd("spotify-launcher", { workspace = "5" })
-     hl.exec_cmd("obsidian", { workspace = "6" })
+     hl.exec_cmd(browser, { workspace = "1 silent"})
+     hl.exec_cmd("intellij-idea-ultimate-edition", { workspace = "2 silent" })
+     hl.exec_cmd("sleep 5 && " .. terminal, { workspace = "3 silent"})
+     hl.exec_cmd("drawy", { workspace = "4 silent"})
+     hl.exec_cmd("spotify-launcher", { workspace = "5 silent" })
 --   hl.exec_cmd(terminal)
 --   hl.exec_cmd("nm-applet")
 --   hl.exec_cmd("waybar & hyprpaper & firefox")
@@ -299,9 +298,12 @@ hl.bind(mainMod .. " + P", hl.dsp.exec_cmd('grim -g "$(slurp)" - | satty -f - --
 hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd('grim - | satty -f - --copy-command wl-copy -o "~/Pictures/Screenshots/%Y%m%d_%H%M%S.png"'))
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("hyprpicker"))
 hl.bind(mainMod .. " + ALT + L", hl.dsp.exec_cmd("swaylock"))
+hl.bind(mainMod .. " + CTRL + K", hl.dsp.exec_cmd("hyprctl kill"))
 
--- Move focus with mainMod + arrow keys
-hl.bind(mainMod .. " + h",  hl.dsp.focus({ direction = "left" })) hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "right" })) hl.bind(mainMod .. " + k",    hl.dsp.focus({ direction = "up" }))
+-- Move focus with mainMod + vim keys
+hl.bind(mainMod .. " + h",  hl.dsp.focus({ direction = "left" })) 
+hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "right" })) 
+hl.bind(mainMod .. " + k",    hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + j",  hl.dsp.focus({ direction = "down" }))
 
 -- Switch workspaces with mainMod + [0-9]
@@ -324,8 +326,7 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({
     action = "toggle",
 }))
 
-hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({
-    mode = "maximized",
+hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "maximized",
     action = "toggle",
 }))
 
