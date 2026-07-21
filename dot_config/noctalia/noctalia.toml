@@ -2,6 +2,8 @@
 enabled = true
 
 [bar.default]
+reserve_space = true
+smart_auto_hide = false
 
 [brightness]
 enable_ddcutil = true
@@ -88,7 +90,7 @@ source = "builtin"
 wallpaper_scheme = "soft"
 
     [theme.templates]
-    builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "qt" ]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "qt", "starship" ]
     enable_community_templates = false
 
 [wallpaper.default]

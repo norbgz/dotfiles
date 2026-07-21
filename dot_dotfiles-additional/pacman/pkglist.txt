@@ -66,6 +66,7 @@ firefox
 firejail
 fsarchiver
 fuzzel
+fwupd
 fzf
 ghostty
 git

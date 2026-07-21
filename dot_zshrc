@@ -33,6 +33,7 @@ alias ls='eza'
 alias cat='bat'
 alias n='nvim'
 alias t='tmux'
+
 source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh
 # Always at the end
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh

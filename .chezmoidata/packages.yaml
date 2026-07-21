@@ -12,6 +12,7 @@ packages:
       - cliphist                 # Clipboard history manager for Wayland
       - yay-bin                  # Aur helper
       - bluetui                  # Tui for bluetooth management
+      - fwupd                    # update firmware
 
       # =========================
       # Hyprland
