@@ -29,8 +29,8 @@ packages:
       - qt5-wayland
       - qt6-wayland             # just some libraries for qt
       # hyprland requires at least one font like sans-serif, which we already have probaby
-      # - grim 
-      # - slurp # those ase for screenshot, but screensharing hyprland guide recommends it as well
+      - grim 
+      - slurp # those ase for screenshot, but screensharing hyprland guide recommends it as well
       # - satty # screenshot adnotation
       - wf-recorder # recording utility
       - cliphist # clipbaord history manager

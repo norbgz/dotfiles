@@ -74,6 +74,7 @@ github-cli
 glances
 gnome-keyring
 grex
+grim
 gst-libav
 gst-plugin-pipewire
 gst-plugins-bad
@@ -177,6 +178,7 @@ rsync
 rtkit
 s-nail
 sg3_utils
+slurp
 smartmontools
 snapper
 sof-firmware

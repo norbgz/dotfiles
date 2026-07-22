@@ -1,37 +1,13 @@
-[backdrop]
-enabled = true
-
 [bar.default]
-background_opacity = 0.39999999105930328
-capsule = true
-center = [ "weather", "clock" ]
-end = [
-    "tray",
-    "clipboard",
-    "notifications",
-    "network",
-    "bluetooth",
-    "volume",
-    "brightness",
-    "wallpaper",
-    "screenshot",
-    "control-center",
-    "session"
-]
+background_opacity = 0.99999997764825821
+capsule = false
+center = [ "control-center", "weather", "clock" ]
+end = [ "tray", "notifications", "network", "bluetooth", "volume", "brightness", "wallpaper", "session" ]
 margin_ends = 0
 radius = 0
 reserve_space = true
 smart_auto_hide = false
 start = [ "workspaces" ]
-
-[brightness]
-enable_ddcutil = true
-ignore_mmids = []
-minimum_brightness = 0.0
-sync_all_monitors = false
-
-    [brightness.monitor.DP-2]
-    backend = "ddcutil"
 
 [control_center.calendar]
 show_events_card = false
@@ -89,30 +65,25 @@ widget_order = [ "lockscreen-login-box@winit", "lockscreen-login-box@DP-2" ]
         show_login_button = true
         show_password_hint = true
 
-[nightlight]
-enabled = true
-force = false
-temperature_day = 6500
-temperature_night = 4800
-
 [notification]
+background_opacity = 0.99999997764825821
 enable_daemon = true
 
 [osd.kinds]
 media = false
 
-[shell]
-settings_show_advanced = false
+[shell.animation]
+enabled = false
 
-    [shell.screenshot]
-    directory = "/home/guzillo/Pictures/Screenshots"
+[shell.screenshot]
+directory = "/home/guzillo/Pictures/Screenshots"
 
 [theme]
 builtin = "Catppuccin"
 community_palette = "Oxocarbon"
 mode = "dark"
 source = "builtin"
-wallpaper_scheme = "soft"
+wallpaper_scheme = "faithful"
 
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "qt", "starship" ]
@@ -122,23 +93,17 @@ wallpaper_scheme = "soft"
 transition_on_startup = false
 
     [wallpaper.automation]
-    enabled = true
+    enabled = false
     interval_seconds = 3600
 
     [wallpaper.default]
-    path = "/home/guzillo/Pictures/Wallpapers/makima-in-the-crowd.jpg"
+    path = "/home/guzillo/Pictures/Wallpapers/post-apo-eyecandy.jpg"
 
     [wallpaper.last]
-    path = "/home/guzillo/Pictures/Wallpapers/makima-in-the-crowd.jpg"
+    path = "/home/guzillo/Pictures/Wallpapers/post-apo-eyecandy.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/guzillo/Pictures/Wallpapers/makima-in-the-crowd.jpg"
-
-    [[wallpaper.favorite]]
-    builtin_palette = "Catppuccin"
-    palette_source = "builtin"
-    path = "/home/guzillo/Pictures/Wallpapers/makima-in-the-crowd.jpg"
-    theme_mode = "dark"
+    path = "/home/guzillo/Pictures/Wallpapers/post-apo-eyecandy.jpg"
 
 [widget.brightness]
 show_label = false
