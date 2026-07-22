@@ -2,8 +2,27 @@
 enabled = true
 
 [bar.default]
+background_opacity = 0.39999999105930328
+capsule = true
+center = [ "weather", "clock" ]
+end = [
+    "tray",
+    "clipboard",
+    "notifications",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "wallpaper",
+    "screenshot",
+    "control-center",
+    "session"
+]
+margin_ends = 0
+radius = 0
 reserve_space = true
 smart_auto_hide = false
+start = [ "workspaces" ]
 
 [brightness]
 enable_ddcutil = true
@@ -13,6 +32,9 @@ sync_all_monitors = false
 
     [brightness.monitor.DP-2]
     backend = "ddcutil"
+
+[control_center.calendar]
+show_events_card = false
 
 [location]
 auto_locate = true
@@ -74,13 +96,16 @@ temperature_day = 6500
 temperature_night = 4800
 
 [notification]
-enable_daemon = false
+enable_daemon = true
 
 [osd.kinds]
 media = false
 
 [shell]
 settings_show_advanced = false
+
+    [shell.screenshot]
+    directory = "/home/guzillo/Pictures/Screenshots"
 
 [theme]
 builtin = "Catppuccin"
@@ -93,14 +118,27 @@ wallpaper_scheme = "soft"
     builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "qt", "starship" ]
     enable_community_templates = false
 
-[wallpaper.default]
-path = "/home/guzillo/Pictures/Wallpapers/makima-in-the-crowd.jpg"
+[wallpaper]
+transition_on_startup = false
 
-[wallpaper.last]
-path = "/home/guzillo/Pictures/Wallpapers/makima-in-the-crowd.jpg"
+    [wallpaper.automation]
+    enabled = true
+    interval_seconds = 3600
 
-[wallpaper.monitors.DP-2]
-path = "/home/guzillo/Pictures/Wallpapers/makima-in-the-crowd.jpg"
+    [wallpaper.default]
+    path = "/home/guzillo/Pictures/Wallpapers/makima-in-the-crowd.jpg"
+
+    [wallpaper.last]
+    path = "/home/guzillo/Pictures/Wallpapers/makima-in-the-crowd.jpg"
+
+    [wallpaper.monitors.DP-2]
+    path = "/home/guzillo/Pictures/Wallpapers/makima-in-the-crowd.jpg"
+
+    [[wallpaper.favorite]]
+    builtin_palette = "Catppuccin"
+    palette_source = "builtin"
+    path = "/home/guzillo/Pictures/Wallpapers/makima-in-the-crowd.jpg"
+    theme_mode = "dark"
 
 [widget.brightness]
 show_label = false
@@ -111,5 +149,11 @@ album_art_only = true
 [widget.network]
 show_label = false
 
+[widget.tray]
+drawer = true
+
 [widget.volume]
 show_label = false
+
+[widget.weather]
+show_condition = false

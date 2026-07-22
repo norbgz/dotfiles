@@ -21,7 +21,7 @@ packages:
       - nautilus                 # File manager
       - noctalia                 # Desktop shell, widgets and system UI
       - hyprland
-      - mako                    # notification daemon
+      # - mako                    # notification daemon
       - pipewire
       - wireplumber             # hyprland list those as screen sharing necessity, although it's probably already installed on arch
       - xdg-desktop-portal-hyprland # let's programcs communicate with hyprland via dbus
@@ -29,9 +29,9 @@ packages:
       - qt5-wayland
       - qt6-wayland             # just some libraries for qt
       # hyprland requires at least one font like sans-serif, which we already have probaby
-      - grim 
-      - slurp # those ase for screenshot, but screensharing hyprland guide recommends it as well
-      - satty # screenshot adnotation
+      # - grim 
+      # - slurp # those ase for screenshot, but screensharing hyprland guide recommends it as well
+      # - satty # screenshot adnotation
       - wf-recorder # recording utility
       - cliphist # clipbaord history manager
       - wl-clipboard # wayland clipboard tools

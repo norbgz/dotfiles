@@ -74,7 +74,6 @@ github-cli
 glances
 gnome-keyring
 grex
-grim
 gst-libav
 gst-plugin-pipewire
 gst-plugins-bad
@@ -119,7 +118,6 @@ lsb-release
 lsscsi
 lvm2
 ly
-mako
 man-db
 man-pages
 matugen
@@ -178,9 +176,7 @@ ripgrep
 rsync
 rtkit
 s-nail
-satty
 sg3_utils
-slurp
 smartmontools
 snapper
 sof-firmware
