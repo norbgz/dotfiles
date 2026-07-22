@@ -51,18 +51,19 @@ local browser     = "firefox"
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 -- Or execute your favorite apps at launch like this:
 --
-hl.on("hyprland.start", function () 
-     hl.exec_cmd("noctalia")  
-     hl.exec_cmd("systemctl --user start hyprpolkitagent")  
+hl.on("hyprland.start", function ()
+     hl.exec_cmd("noctalia")
+     hl.exec_cmd("systemctl --user start hyprpolkitagent")
      hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
      hl.exec_cmd("./xdph-autostart.sh")
      hl.exec_cmd("wl-paste --type text --watch cliphist store")
      hl.exec_cmd("wl-paste --type image --watch cliphist store")
      hl.exec_cmd("openrgb --color black")
+     hl.exec_cmd("udiskie --tray --notify")
      hl.exec_cmd("hypridle")
      hl.exec_cmd(browser, { workspace = "1 silent"})
-     hl.exec_cmd("intellij-idea-ultimate-edition", { workspace = "2 silent" })
-     hl.exec_cmd("sleep 5 && " .. terminal, { workspace = "3 silent"})
+     hl.exec_cmd("zeditor --new", { workspace = "2 silent" })
+     hl.exec_cmd(terminal, { workspace = "3 silent"})
      hl.exec_cmd("drawy", { workspace = "4 silent"})
      hl.exec_cmd("spotify-launcher", { workspace = "5 silent" })
 --   hl.exec_cmd(terminal)
@@ -312,8 +313,8 @@ hl.bind(mainMod .. " + ALT + L", hl.dsp.exec_cmd("swaylock"))
 hl.bind(mainMod .. " + CTRL + K", hl.dsp.exec_cmd("hyprctl kill"))
 
 -- Move focus with mainMod + vim keys
-hl.bind(mainMod .. " + h",  hl.dsp.focus({ direction = "left" })) 
-hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "right" })) 
+hl.bind(mainMod .. " + h",  hl.dsp.focus({ direction = "left" }))
+hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + k",    hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + j",  hl.dsp.focus({ direction = "down" }))
 
@@ -359,6 +360,10 @@ hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "e-1" }))
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
+
+-- pc mul keys
+hl.bind(mainMod .. " + page_up", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"), { locked = true, repeating = true })
+hl.bind(mainMod .. " + page_down", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"),      { locked = true, repeating = true })
 
 -- Laptop multimedia keys for volume and LCD brightness
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"), { locked = true, repeating = true })
@@ -428,6 +433,20 @@ hl.window_rule({
 hl.window_rule({
     name = "change-border-color-while-maximized",
     match = { fullscreen_state_client = 1 },
-    border_color =  "rgba(ff8800ff)" 
+    border_color =  "rgba(ff8800ff)"
 })
 
+-- for fuzzel blur
+hl.layer_rule({
+    name = "launcher",
+    match = {
+        namespace = "launcher",
+    },
+
+    blur = true,
+    ignore_alpha = 0,
+    animation = "slide",
+})
+
+-- For Noctalia Color templates
+require("noctalia").apply_theme()

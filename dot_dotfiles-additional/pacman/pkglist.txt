@@ -1,3 +1,4 @@
+7zip
 accountsservice
 alsa-firmware
 alsa-plugins
@@ -220,6 +221,7 @@ xfsprogs
 xl2tpd
 yay-bin
 yazi
+zed
 zoxide
 zsh
 zsh-autosuggestions

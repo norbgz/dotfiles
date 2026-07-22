@@ -13,6 +13,7 @@ packages:
       - yay-bin                  # Aur helper
       - bluetui                  # Tui for bluetooth management
       - fwupd                    # update firmware
+      - 7zip                     # unzipper
 
       # =========================
       # Hyprland
@@ -80,6 +81,7 @@ packages:
       - btop                     # System resource monitor
       - vim                      # Text editor
       - neovim                   # Modern Vim-based editor
+      - zed                      # Another modern vim-based editor
       - fastfetch                # System information tool
       - eza                      # Modern ls replacement
       - starship                 # Shell prompt
