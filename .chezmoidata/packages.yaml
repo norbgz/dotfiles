@@ -14,6 +14,7 @@ packages:
       - bluetui                  # Tui for bluetooth management
       - fwupd                    # update firmware
       - 7zip                     # unzipper
+      - nwg-look                 # gtk apps theming
 
       # =========================
       # Hyprland
