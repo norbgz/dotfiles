@@ -38,7 +38,7 @@ packages:
       - wl-clipboard # wayland clipboard tools
       - hyprpicker # color picker
       - hypridle #idling
-      - swaylock #lock
+      # - swaylock #lock
       - gnome-keyring # for ssh-agent systemd service
     
       # =========================
