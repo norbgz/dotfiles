@@ -60,8 +60,6 @@ packages:
       - openrgb                  # RGB hardware control
       - obsidian                 # Note taking
       - drawy                    # Whiteboard
-      - dbeaver                  # Database management
-
 
       # =========================
       # CLI / Development Tools

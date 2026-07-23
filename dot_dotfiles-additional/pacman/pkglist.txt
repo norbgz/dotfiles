@@ -41,7 +41,6 @@ cliphist
 cloc
 cpupower
 cryptsetup
-dbeaver
 ddcutil
 device-mapper
 diffutils
