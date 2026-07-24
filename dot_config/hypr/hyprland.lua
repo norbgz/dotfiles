@@ -455,5 +455,12 @@ hl.window_rule({
 	float = true,
 })
 
+hl.window_rule({
+	name = "start noctalia settings floating",
+	match = {
+		class="dev.noctalia.Noctalia"
+	},
+	float = true,
+})
 -- For Noctalia Color templates
 require("noctalia").apply_theme()

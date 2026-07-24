@@ -89,7 +89,7 @@ enable_daemon = true
 media = false
 
 [shell.animation]
-enabled = false
+enabled = true
 
 [shell.screenshot]
 directory = "/home/guzillo/Pictures/Screenshots"
