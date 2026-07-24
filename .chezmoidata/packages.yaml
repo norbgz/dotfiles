@@ -61,6 +61,7 @@ packages:
       - openrgb                  # RGB hardware control
       - obsidian                 # Note taking
       - drawy                    # Whiteboard
+      - gnome-calculator
 
       # =========================
       # CLI / Development Tools
