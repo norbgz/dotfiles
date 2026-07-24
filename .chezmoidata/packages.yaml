@@ -98,7 +98,18 @@ packages:
       - lazygit                  # Terminal UI for Git
       - lazydocker               # Terminal UI for Docker
       - docker                   # Container platform
-
+      - atac                     # Postman like in terminal
+      # yazi dependicies
+      - ffmpeg 
+      - 7zip
+      - jq
+      - poppler
+      - fd
+      - ripgrep
+      - fzf
+      - zoxide
+      - resvg
+      - imagemagick
 
       # =========================
       # Shell
