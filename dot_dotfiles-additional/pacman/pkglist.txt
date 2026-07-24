@@ -73,6 +73,7 @@ ghostty
 git
 github-cli
 glances
+gnome-calculator
 gnome-keyring
 grex
 grim

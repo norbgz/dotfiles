@@ -447,5 +447,13 @@ hl.layer_rule({
     animation = "slide",
 })
 
+hl.window_rule({
+	name = "start gnome calculator floating",
+	match = {
+		class="org.gnome.Calculator"
+	},
+	float = true,
+})
+
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
