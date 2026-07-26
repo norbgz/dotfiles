@@ -49,6 +49,7 @@ dmidecode
 dmraid
 dnsmasq
 docker
+docker-compose
 dosfstools
 drawy
 duf
@@ -65,6 +66,7 @@ fastfetch
 ffmpegthumbnailer
 firefox
 firejail
+flatpak
 fsarchiver
 fuzzel
 fwupd
