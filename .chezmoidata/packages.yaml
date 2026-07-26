@@ -25,8 +25,8 @@ packages:
       - noctalia                 # Desktop shell, widgets and system UI
       - hyprland
       # - mako                    # notification daemon
-      - pipewire
-      - wireplumber             # hyprland list those as screen sharing necessity, although it's probably already installed on arch
+      # - pipewire i've commented this because it caused some issues on cachy idk, it should be already handled by your os tho
+      # - wireplumber             # hyprland list those as screen sharing necessity, although it's probably already installed on arch
       - xdg-desktop-portal-hyprland # let's programcs communicate with hyprland via dbus
       - hyprpolkitagent             # for gui apps to take elevated permissions
       - qt5-wayland
@@ -128,3 +128,4 @@ packages:
       - ttf-jetbrains-mono-nerd   # Programming font with Nerd Font icons
     aur:
       - intellij-idea-ultimate-edition # idea ide
+      - bruno-bin # api tester

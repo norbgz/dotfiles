@@ -1,1 +1,2 @@
+bruno-bin
 intellij-idea-ultimate-edition
