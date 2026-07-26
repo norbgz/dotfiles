@@ -12,4 +12,12 @@ yay -S --needed \
     {{ . }} \
 {{ end }}
 {{ end }}
+
+{{ if .packages.flatpak -}}
+flatpak install -y flathub \
+{{ range .packages.flatpak -}}
+    {{ . }} \
+{{ end }}
+{{ end }}
+
 {{ end }}

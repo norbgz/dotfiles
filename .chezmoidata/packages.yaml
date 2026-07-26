@@ -24,8 +24,7 @@ packages:
       - nautilus                 # File manager
       - noctalia                 # Desktop shell, widgets and system UI
       - hyprland
-      # - mako                    # notification daemon
-      # - pipewire i've commented this because it caused some issues on cachy idk, it should be already handled by your os tho
+      # - pipewire 
       # - wireplumber             # hyprland list those as screen sharing necessity, although it's probably already installed on arch
       - xdg-desktop-portal-hyprland # let's programcs communicate with hyprland via dbus
       - hyprpolkitagent             # for gui apps to take elevated permissions
@@ -34,7 +33,6 @@ packages:
       # hyprland requires at least one font like sans-serif, which we already have probaby
       - grim 
       - slurp # those ase for screenshot, but screensharing hyprland guide recommends it as well
-      # - satty # screenshot adnotation
       - wf-recorder # recording utility
       - cliphist # clipbaord history manager
       - wl-clipboard # wayland clipboard tools
@@ -129,3 +127,5 @@ packages:
     aur:
       - intellij-idea-ultimate-edition # idea ide
       - bruno-bin # api tester
+  flatpak:
+    com.usebruno.Bruno
