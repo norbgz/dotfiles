@@ -452,15 +452,15 @@ hl.window_rule({
 	match = {
 		class="org.gnome.Calculator"
 	},
-	float = true,
+	float = true
 })
 
 hl.window_rule({
-	name = "start gnome calculator floating",
+	name = "start gnome clocks floating",
 	match = {
 		class="org.gnome.clocks"
 	},
-	float = true,
+	float = true
 })
 
 hl.window_rule({
@@ -468,7 +468,7 @@ hl.window_rule({
 	match = {
 		class="dev.noctalia.Noctalia"
 	},
-	float = true,
+	float = true
 })
 
 -- For Noctalia Color templates
