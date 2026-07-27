@@ -456,6 +456,14 @@ hl.window_rule({
 })
 
 hl.window_rule({
+	name = "start gnome calculator floating",
+	match = {
+		class="org.gnome.clocks"
+	},
+	float = true,
+})
+
+hl.window_rule({
 	name = "start noctalia settings floating",
 	match = {
 		class="dev.noctalia.Noctalia"

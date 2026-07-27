@@ -76,6 +76,7 @@ git
 github-cli
 glances
 gnome-calculator
+gnome-clocks
 gnome-keyring
 grex
 grim
