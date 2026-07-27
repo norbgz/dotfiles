@@ -126,6 +126,6 @@ packages:
 
       - ttf-jetbrains-mono-nerd   # Programming font with Nerd Font icons
     aur:
-      - intellij-idea-ultimate-edition # idea ide
+      - jetbrains-toolbox
   flatpak:
     - com.usebruno.Bruno # api tester

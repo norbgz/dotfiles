@@ -1,2 +1,7 @@
 export EDITOR=nvim
 export TERMINAL=ghostty
+
+
+# Added by Toolbox App
+export PATH="$PATH:/home/guzillo/.local/share/JetBrains/Toolbox/scripts"
+
