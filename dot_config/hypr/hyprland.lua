@@ -40,7 +40,7 @@ local terminal    = "ghostty"
 local fileManager = terminal .. " -e yazi"
 local menu        = "fuzzel"
 local resource_monitor = terminal .. " -e btop"
-local browser     = "firefox"
+local browser     = "brave-origin"
 
 -------------------
 ---- AUTOSTART ----
@@ -470,5 +470,6 @@ hl.window_rule({
 	},
 	float = true,
 })
+
 -- For Noctalia Color templates
 require("noctalia").apply_theme()

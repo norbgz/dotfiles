@@ -55,13 +55,13 @@ packages:
       - mpv                      # Media player
       - loupe                    # Image viewer
       - papers                   # PDF viewer
-      - firefox                 # Web browser
       - steam                    # Gaming platform
       - openrgb                  # RGB hardware control
       - obsidian                 # Note taking
       - drawy                    # Whiteboard
       - gnome-calculator
       - gnome-clocks
+      - brave-origin-bin
 
       # =========================
       # CLI / Development Tools

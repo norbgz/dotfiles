@@ -15,6 +15,7 @@ bluez-hid2hci
 bluez-libs
 bluez-obex
 bluez-utils
+brave-origin-bin
 btop
 btrfs-assistant
 btrfs-progs
@@ -64,7 +65,6 @@ eza
 f2fs-tools
 fastfetch
 ffmpegthumbnailer
-firefox
 firejail
 flatpak
 fsarchiver
