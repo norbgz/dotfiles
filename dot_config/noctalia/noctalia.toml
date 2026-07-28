@@ -3,8 +3,8 @@ background_opacity = 0.59999998658895493
 capsule = false
 center = [ "weather", "clock" ]
 end = [ "tray", "notifications", "network", "bluetooth", "volume", "brightness", "wallpaper", "control-center", "session" ]
-margin_ends = 600
-radius = 15
+margin_ends = 0
+radius = 0
 reserve_space = true
 smart_auto_hide = false
 start = [ "workspaces" ]
@@ -21,6 +21,17 @@ sync_all_monitors = false
 
 [control_center.calendar]
 show_events_card = true
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
 
 [location]
 auto_locate = true
@@ -111,13 +122,13 @@ transition_on_startup = false
     interval_seconds = 3600
 
     [wallpaper.default]
-    path = "/home/guzillo/Pictures/Wallpapers/anime-girl-in-the-forest.png"
+    path = "/home/guzillo/Pictures/Wallpapers/post-apo-eyecandy.jpg"
 
     [wallpaper.last]
-    path = "/home/guzillo/Pictures/Wallpapers/anime-girl-in-the-forest.png"
+    path = "/home/guzillo/Pictures/Wallpapers/post-apo-eyecandy.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/guzillo/Pictures/Wallpapers/anime-girl-in-the-forest.png"
+    path = "/home/guzillo/Pictures/Wallpapers/post-apo-eyecandy.jpg"
 
 [widget.brightness]
 show_label = false
