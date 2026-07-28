@@ -147,3 +147,6 @@ show_label = false
 
 [widget.weather]
 show_condition = false
+
+[widget.workspaces]
+capsule_radius = 4
