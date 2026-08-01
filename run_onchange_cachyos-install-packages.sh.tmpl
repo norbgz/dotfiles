@@ -6,13 +6,6 @@ sudo pacman -S --needed \
     {{ . }} \
 {{ end }}
 
-{{ if .packages.arch.aur -}}
-yay -S --needed \
-{{ range .packages.arch.aur -}}
-    {{ . }} \
-{{ end }}
-{{ end }}
-
 {{ if .packages.flatpak -}}
 flatpak install -y flathub \
 {{ range .packages.flatpak -}}

@@ -61,12 +61,6 @@ hl.on("hyprland.start", function ()
      hl.exec_cmd("openrgb --color black")
      hl.exec_cmd("udiskie --tray --notify")
      hl.exec_cmd("hypridle")
-     hl.exec_cmd(browser, { workspace = "1 silent"})
-     hl.exec_cmd(terminal, { workspace = "3 silent"})
-     hl.exec_cmd("drawy", { workspace = "4 silent"})
-     hl.exec_cmd("obsidian", { workspace = "5 silent"})
-
-     hl.exec_cmd("spotify-launcher", { workspace = "special:magic silent" })
 --   hl.exec_cmd(terminal)
 --   hl.exec_cmd("nm-applet")
 --   hl.exec_cmd("waybar & hyprpaper & firefox")
@@ -341,6 +335,17 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "maximized",
     action = "toggle",
 }))
+
+-- Groups
+hl.bind(mainMod .. " + G", hl.dsp.group.toggle()) 
+hl.bind(mainMod .. " + M", hl.dsp.group.next()) 
+hl.bind(mainMod .. " + N", hl.dsp.group.prev()) 
+hl.bind(mainMod .. " + CTRL + H", hl.dsp.window.move({into_or_create_group="left"}))
+hl.bind(mainMod .. " + CTRL + J", hl.dsp.window.move({into_or_create_group="down"}))
+hl.bind(mainMod .. " + CTRL + K", hl.dsp.window.move({into_or_create_group="up"}))
+hl.bind(mainMod .. " + CTRL + L", hl.dsp.window.move({into_or_create_group="right"}))
+hl.bind(mainMod .. " + CTRL + G", hl.dsp.window.move({out_of_group=true}))
+hl.bind(mainMod .. " + CTRL + L", hl.dsp.group.lock())
 
 -- Resizing windows
 --
