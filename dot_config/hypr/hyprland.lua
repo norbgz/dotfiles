@@ -429,13 +429,6 @@ hl.window_rule({
     float = true,
 })
 
--- indicate maximized with different border color
-hl.window_rule({
-    name = "change-border-color-while-maximized",
-    match = { fullscreen_state_client = 1 },
-    border_color =  "rgba(ff8800ff)"
-})
-
 -- for fuzzel blur
 hl.layer_rule({
     name = "launcher",
