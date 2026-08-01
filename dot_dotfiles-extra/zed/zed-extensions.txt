@@ -1,0 +1,6 @@
+Installed extensions (5):
+- Catppuccin (catppuccin) v0.2.25
+- HTML (html) v0.3.1
+- Java (java) v6.8.21
+- Lua (lua) v0.1.9
+- XML (xml) v0.1.0
