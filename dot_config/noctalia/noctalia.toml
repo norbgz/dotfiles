@@ -122,13 +122,13 @@ transition_on_startup = false
     interval_seconds = 3600
 
     [wallpaper.default]
-    path = "/home/guzillo/Pictures/Wallpapers/post-apo-eyecandy.jpg"
+    path = "/home/guzillo/Pictures/Wallpapers/anime-girl-in-the-forest.png"
 
     [wallpaper.last]
-    path = "/home/guzillo/Pictures/Wallpapers/post-apo-eyecandy.jpg"
+    path = "/home/guzillo/Pictures/Wallpapers/anime-girl-in-the-forest.png"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/guzillo/Pictures/Wallpapers/post-apo-eyecandy.jpg"
+    path = "/home/guzillo/Pictures/Wallpapers/anime-girl-in-the-forest.png"
 
 [widget.brightness]
 show_label = false
@@ -149,4 +149,4 @@ show_label = false
 show_condition = false
 
 [widget.workspaces]
-capsule_radius = 4
+capsule_radius = 0
