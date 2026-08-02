@@ -75,6 +75,7 @@ ghostty
 git
 github-cli
 glances
+gnome-boxes
 gnome-calculator
 gnome-clocks
 gnome-keyring

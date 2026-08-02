@@ -6,4 +6,4 @@ Target = *
 
 [Action]
 When = PostTransaction
-Exec = /bin/sh -c '/usr/bin/pacman -Qqen > /home/guzillo/.dotfiles-extra/pacman/pkglist.txt && /usr/bin/pacman -Qqem > /home/guzillo/.dotfiles-extra/pacman/foreignpkglist.txt'
+Exec = /bin/sh -c '/usr/bin/pacman -Qqen > /home/guzillo/.dotfiles-extra/pacman/pkglist.txt && /usr/bin/pacman -Qqem > /home/guzillo/.dotfiles-extra/pacman/foreignpkglist.txt || true'

@@ -60,6 +60,7 @@ packages:
       - drawy                    # Whiteboard
       - gnome-calculator
       - gnome-clocks
+      - gnome-boxes              # vms
       - brave-origin-bin
 
       # =========================
