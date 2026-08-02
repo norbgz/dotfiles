@@ -204,6 +204,7 @@ ttf-jetbrains-mono-nerd
 ttf-liberation
 ttf-meslo-nerd
 ttf-opensans
+ttyper
 udiskie
 ufw
 ufw-extras

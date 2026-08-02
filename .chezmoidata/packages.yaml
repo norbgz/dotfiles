@@ -128,5 +128,6 @@ packages:
     # manually: 
     # - jetbrains-toolbox
     # - intellij
+    # - bibata ice cursor
   flatpak:
     - com.usebruno.Bruno # api tester

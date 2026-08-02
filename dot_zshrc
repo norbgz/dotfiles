@@ -28,7 +28,7 @@ function y() {
 	command rm -f -- "$tmp"
 }
 
-alias pkgs=$EDITOR '~/.local/share/chezmoi/.chezmoidata/packages.yaml'
+alias pkgs='vim ~/.local/share/chezmoi/.chezmoidata/packages.yaml'
 alias ls='eza'
 alias cat='bat'
 alias zed='zeditor'

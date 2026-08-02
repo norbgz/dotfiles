@@ -149,4 +149,5 @@ show_label = false
 show_condition = false
 
 [widget.workspaces]
+active_pill_size = 1.0
 capsule_radius = 0
