@@ -22,8 +22,8 @@ nnoremap <c-t> :action ActivateTerminalToolWindow<CR>
 nnoremap <leader>t :action Terminal.OpenInReworkedTerminal<CR>
 
 " Editor splits and tabs
-nnoremap <leader><bar> :action SplitVertically<CR>
-nnoremap <leader>- :action SplitHorizontally<CR>
+nnoremap <leader>% :action SplitVertically<CR>
+nnoremap <leader>" :action SplitHorizontally<CR>
 nnoremap <leader>su :action Unsplit<CR>
 nnoremap <leader>sm :action MoveEditorToOppositeTabGroup<CR>
 

@@ -137,7 +137,6 @@ modemmanager
 mpv
 mtools
 nautilus
-neovim
 netctl
 networkmanager
 networkmanager-openvpn
