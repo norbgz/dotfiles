@@ -446,29 +446,23 @@ hl.layer_rule({
     animation = "slide",
 })
 
-hl.window_rule({
-	name = "start gnome calculator floating",
-	match = {
-		class="org.gnome.Calculator"
-	},
-	float = true
-})
 
-hl.window_rule({
-	name = "start gnome clocks floating",
-	match = {
-		class="org.gnome.clocks"
-	},
-	float = true
-})
+local floating = {
+    "dev.noctalia.Noctalia",
+    "org.gnome.Calculator",
+    "org.gnome.clocks",
+    "Spotify",
+}
 
-hl.window_rule({
-	name = "start noctalia settings floating",
-	match = {
-		class="dev.noctalia.Noctalia"
-	},
-	float = true
-})
+for _, class in ipairs(floating) do
+    hl.window_rule({
+        name = "start floating: " .. class,
+        match = {
+            class = class,
+        },
+        float = true,
+    })
+end
 
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
