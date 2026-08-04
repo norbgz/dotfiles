@@ -1,4 +1,5 @@
 [bar.default]
+auto_hide = false
 background_opacity = 1.0
 capsule = false
 center = [ "weather", "clock" ]
@@ -6,9 +7,10 @@ end = [ "tray", "notifications", "network", "bluetooth", "volume", "brightness",
 margin_ends = 0
 radius = 0
 reserve_space = true
+show_on_workspace_switch = false
 smart_auto_hide = false
 start = [ "workspaces" ]
-thickness = 30
+thickness = 25
 
 [brightness]
 enable_ddcutil = true
@@ -97,11 +99,14 @@ enable_daemon = true
 [osd.kinds]
 media = false
 
-[shell.animation]
-enabled = false
+[shell]
+settings_show_advanced = false
 
-[shell.screenshot]
-directory = "/home/guzillo/Pictures/Screenshots"
+    [shell.animation]
+    enabled = false
+
+    [shell.screenshot]
+    directory = "/home/guzillo/Pictures/Screenshots"
 
 [theme]
 builtin = "Catppuccin"

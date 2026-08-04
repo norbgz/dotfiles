@@ -32,6 +32,7 @@ alias pkgs='vim ~/.local/share/chezmoi/.chezmoidata/packages.yaml'
 alias ls='eza'
 alias cat='bat'
 alias zed='zeditor'
+alias noctalia_update_config='noctalia config export > tmp; mv tmp ~/.config/noctalia/noctalia.toml;'
 
 source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh
 # Always at the end
