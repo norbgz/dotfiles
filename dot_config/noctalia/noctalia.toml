@@ -103,7 +103,7 @@ media = false
 settings_show_advanced = false
 
     [shell.animation]
-    enabled = false
+    enabled = true
 
     [shell.screenshot]
     directory = "/home/guzillo/Pictures/Screenshots"
@@ -154,5 +154,5 @@ show_label = false
 show_condition = false
 
 [widget.workspaces]
-active_pill_size = 1.0
-capsule_radius = 0
+active_pill_size = 2.3000000000000003
+capsule_radius = 8
