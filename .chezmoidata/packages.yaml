@@ -62,6 +62,7 @@ packages:
       - gnome-clocks
       - gnome-boxes              # vms
       - brave-origin-bin
+      - godot
 
       # =========================
       # CLI / Development Tools

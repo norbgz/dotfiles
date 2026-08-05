@@ -79,6 +79,7 @@ gnome-boxes
 gnome-calculator
 gnome-clocks
 gnome-keyring
+godot
 grex
 grim
 gst-libav
