@@ -81,7 +81,6 @@ packages:
       - bat                      # Modern cat replacement
       - btop                     # System resource monitor
       - vim                      # Text editor
-      - neovim                   # Modern Vim-based editor
       - zed                      # Another modern vim-based editor
       - fastfetch                # System information tool
       - eza                      # Modern ls replacement
