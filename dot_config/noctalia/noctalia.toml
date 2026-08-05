@@ -7,6 +7,7 @@ end = [ "tray", "notifications", "network", "bluetooth", "volume", "brightness",
 margin_ends = 0
 radius = 0
 reserve_space = true
+shadow = false
 show_on_workspace_switch = false
 smart_auto_hide = false
 start = [ "workspaces" ]
