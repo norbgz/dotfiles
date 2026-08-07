@@ -3,11 +3,12 @@ auto_hide = false
 background_opacity = 1.0
 capsule = false
 center = [ "weather", "clock" ]
+contact_shadow = true
 end = [ "tray", "notifications", "network", "bluetooth", "volume", "brightness", "wallpaper", "control-center", "session" ]
 margin_ends = 0
 radius = 0
 reserve_space = true
-shadow = false
+shadow = true
 show_on_workspace_switch = false
 smart_auto_hide = false
 start = [ "workspaces" ]
@@ -135,6 +136,9 @@ transition_on_startup = false
 
     [wallpaper.monitors.DP-2]
     path = "/home/guzillo/Pictures/Wallpapers/anime-girl-in-the-forest.png"
+
+[weather]
+refresh_minutes = 15
 
 [widget.brightness]
 show_label = false
