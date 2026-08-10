@@ -190,6 +190,7 @@ slurp
 smartmontools
 snapper
 sof-firmware
+solanum
 spotify-launcher
 starship
 steam

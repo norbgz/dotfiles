@@ -287,9 +287,8 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal))
 local closeWindowBind = hl.bind(mainMod .. " + W", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
-hl.bind(mainMod .. " + SHIFT + DELETE", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
+hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
-hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd("nautilus"))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + SHIFT + D", hl.dsp.exec_cmd("cliphist list | fuzzel --dmenu --with-nth 2 | cliphist decode | wl-copy"))
@@ -335,9 +334,9 @@ hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "maximized"
 }))
 
 -- Groups
-hl.bind(mainMod .. " + G", hl.dsp.group.toggle()) 
-hl.bind(mainMod .. " + M", hl.dsp.group.next()) 
-hl.bind(mainMod .. " + N", hl.dsp.group.prev()) 
+hl.bind(mainMod .. " + G", hl.dsp.group.toggle())
+hl.bind(mainMod .. " + M", hl.dsp.group.next())
+hl.bind(mainMod .. " + N", hl.dsp.group.prev())
 hl.bind(mainMod .. " + CTRL + H", hl.dsp.window.move({into_or_create_group="left"}))
 hl.bind(mainMod .. " + CTRL + J", hl.dsp.window.move({into_or_create_group="down"}))
 hl.bind(mainMod .. " + CTRL + K", hl.dsp.window.move({into_or_create_group="up"}))
@@ -449,6 +448,7 @@ local floating = {
     "dev.noctalia.Noctalia",
     "org.gnome.Calculator",
     "org.gnome.clocks",
+    "org.gnome.Solanum"
 }
 
 for _, class in ipairs(floating) do

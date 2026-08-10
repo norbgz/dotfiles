@@ -63,6 +63,7 @@ packages:
       - gnome-boxes              # vms
       - brave-origin-bin
       - godot
+      - solanum                  # pomodoro
 
       # =========================
       # CLI / Development Tools
