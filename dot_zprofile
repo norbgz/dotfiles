@@ -1,4 +1,4 @@
-export EDITOR=zeditor
+export EDITOR=vim
 export TERMINAL=ghostty
 
 

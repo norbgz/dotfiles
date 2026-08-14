@@ -35,8 +35,8 @@ nnoremap <c-k> <c-w>k
 nnoremap <c-l> <c-w>l
 nnoremap <s-Tab> :action PreviousTab<CR>
 nnoremap <Tab> :action NextTab<CR>
-nnoremap <leader>x :action CloseContent<CR>
-nnoremap <leader>X :action CloseAllEditors<CR>
+nnoremap <C-w> :action CloseContent<CR>
+nnoremap <leader>w :action CloseAllEditors<CR>
 nnoremap <Leader>en :action EditSourceInNewWindow<CR>
 
 " Motion and selection
