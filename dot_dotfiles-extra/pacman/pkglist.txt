@@ -169,6 +169,7 @@ plocate
 plymouth
 poppler-glib
 power-profiles-daemon
+prismlauncher
 pulseaudio-alsa
 pv
 python

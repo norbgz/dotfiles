@@ -43,7 +43,7 @@ packages:
       # =========================
       # GUI Applications
       # =========================
-
+      - prismlauncher
       - obs-studio               # Screen recording and streaming
       - isoimagewriter           # Write ISO images to USB drives
       - qbittorrent              # Torrent client
@@ -132,3 +132,4 @@ packages:
     # - bibata ice cursor
   flatpak:
     - com.usebruno.Bruno # api tester
+    - org.vinegarhq.Sober
