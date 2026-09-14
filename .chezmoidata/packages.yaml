@@ -112,6 +112,7 @@ packages:
       - zoxide
       - resvg
       - imagemagick
+      - downgrade
 
       # =========================
       # Shell

@@ -52,6 +52,7 @@ dnsmasq
 docker
 docker-compose
 dosfstools
+downgrade
 drawy
 duf
 dust
@@ -195,6 +196,7 @@ solanum
 spotify-launcher
 starship
 steam
+stress-ng
 sudo
 swaylock
 sysfsutils
