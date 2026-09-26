@@ -36,6 +36,7 @@ cachyos-wallpapers
 cantarell-fonts
 cava
 chezmoi
+chromium
 chwd
 clamav
 cliphist
@@ -129,6 +130,7 @@ lvm2
 ly
 man-db
 man-pages
+mangohud
 matugen
 mdadm
 meld
@@ -231,7 +233,6 @@ xdg-desktop-portal-hyprland
 xdg-user-dirs
 xfsprogs
 xl2tpd
-yay-bin
 yazi
 zed
 zoxide

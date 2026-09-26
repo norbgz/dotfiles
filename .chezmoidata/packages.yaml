@@ -113,6 +113,7 @@ packages:
       - resvg
       - imagemagick
       - downgrade
+      - mangohud
 
       # =========================
       # Shell
