@@ -122,6 +122,7 @@ linux-cachyos-headers
 linux-cachyos-lts
 linux-cachyos-lts-headers
 linux-firmware
+localsend
 logrotate
 loupe
 lsb-release

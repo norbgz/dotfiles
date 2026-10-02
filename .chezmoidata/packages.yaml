@@ -44,6 +44,7 @@ packages:
       # GUI Applications
       # =========================
       - prismlauncher
+      - localsend
       - obs-studio               # Screen recording and streaming
       - isoimagewriter           # Write ISO images to USB drives
       - qbittorrent              # Torrent client
