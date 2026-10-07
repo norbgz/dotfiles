@@ -441,23 +441,5 @@ hl.layer_rule({
     animation = "slide",
 })
 
-
-local floating = {
-    "dev.noctalia.Noctalia",
-    "org.gnome.Calculator",
-    "org.gnome.clocks",
-    "org.gnome.Solanum"
-}
-
-for _, class in ipairs(floating) do
-    hl.window_rule({
-        name = "start floating: " .. class,
-        match = {
-            class = class,
-        },
-        float = true,
-    })
-end
-
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
