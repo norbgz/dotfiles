@@ -294,9 +294,9 @@ hl.bind(mainMod .. " + R", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + U", hl.dsp.layout("togglesplit"))    -- dwindle only
 hl.bind(mainMod .. " + I", hl.dsp.exec_cmd(resource_monitor))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
-hl.bind(mainMod .. " + P", hl.dsp.exec_cmd('noctalia msg screenshot-region'))
+hl.bind(mainMod .. " + Y", hl.dsp.exec_cmd('noctalia msg screenshot-region'))
 
-hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd('noctalia msg screenshot-fullscreen'))
+hl.bind(mainMod .. " + SHIFT + Y", hl.dsp.exec_cmd('noctalia msg screenshot-fullscreen'))
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("hyprpicker"))
 hl.bind(mainMod .. " + ALT + L", hl.dsp.exec_cmd("noctalia msg session lock"))
 hl.bind(mainMod .. " + CTRL + ALT + K", hl.dsp.exec_cmd("hyprctl kill"))
@@ -333,8 +333,8 @@ hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "maximized"
 
 -- Groups
 hl.bind(mainMod .. " + G", hl.dsp.group.toggle())
-hl.bind(mainMod .. " + M", hl.dsp.group.next())
-hl.bind(mainMod .. " + N", hl.dsp.group.prev())
+hl.bind(mainMod .. " + N", hl.dsp.group.next())
+hl.bind(mainMod .. " + P", hl.dsp.group.prev())
 hl.bind(mainMod .. " + CTRL + H", hl.dsp.window.move({into_or_create_group="left"}))
 hl.bind(mainMod .. " + CTRL + J", hl.dsp.window.move({into_or_create_group="down"}))
 hl.bind(mainMod .. " + CTRL + K", hl.dsp.window.move({into_or_create_group="up"}))

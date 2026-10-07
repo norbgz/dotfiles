@@ -4,7 +4,18 @@ background_opacity = 1.0
 capsule = false
 center = [ "weather", "clock" ]
 contact_shadow = true
-end = [ "tray", "notifications", "network", "bluetooth", "volume", "brightness", "wallpaper", "control-center", "session" ]
+end = [
+    "tray",
+    "notifications",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "wallhaven",
+    "wallpaper",
+    "control-center",
+    "session"
+]
 margin_ends = 0
 radius = 0
 reserve_space = true
@@ -22,6 +33,8 @@ sync_all_monitors = false
 
     [brightness.monitor.DP-2]
     backend = "ddcutil"
+
+[calendar]
 
 [control_center.calendar]
 show_events_card = true
@@ -43,7 +56,7 @@ auto_locate = true
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
-widget_order = [ "lockscreen-login-box@winit", "lockscreen-login-box@DP-2" ]
+widget_order = [ "lockscreen-login-box@FALLBACK", "lockscreen-login-box@winit", "lockscreen-login-box@DP-2" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -51,11 +64,13 @@ widget_order = [ "lockscreen-login-box@winit", "lockscreen-login-box@DP-2" ]
     visible = true
 
     [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
-    box_height = 70.0
-    box_width = 400.0
+    box_height = 196.0
+    box_width = 720.0
     cx = 960.0
     cy = 961.0
     output = "DP-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
     rotation = 0.0
     type = "login_box"
 
@@ -63,18 +78,53 @@ widget_order = [ "lockscreen-login-box@winit", "lockscreen-login-box@DP-2" ]
         background_color = "surface_variant"
         background_opacity = 0.88
         background_radius = 12.0
+        center_password_text = false
         input_opacity = 1.0
         input_radius = 6.0
+        layout = "regular"
         show_caps_lock = true
         show_keyboard_layout = true
         show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "FALLBACK"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
 
     [lockscreen_widgets.widget."lockscreen-login-box@winit"]
-    box_height = 70.0
-    box_width = 400.0
+    box_height = 196.0
+    box_width = 720.0
     cx = 468.0
     cy = 895.0
     output = "winit"
+    placement_height = 0.0
+    placement_width = 0.0
     rotation = 0.0
     type = "login_box"
 
@@ -82,11 +132,17 @@ widget_order = [ "lockscreen-login-box@winit", "lockscreen-login-box@DP-2" ]
         background_color = "surface_variant"
         background_opacity = 0.88
         background_radius = 12.0
+        center_password_text = false
         input_opacity = 1.0
         input_radius = 6.0
+        layout = "regular"
         show_caps_lock = true
         show_keyboard_layout = true
         show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
 
 [nightlight]
 enabled = true
@@ -100,6 +156,9 @@ enable_daemon = true
 
 [osd.kinds]
 media = false
+
+[plugins]
+enabled = [ "noctalia/wallhaven" ]
 
 [shell]
 settings_show_advanced = false
@@ -129,13 +188,13 @@ transition_on_startup = false
     interval_seconds = 3600
 
     [wallpaper.default]
-    path = "/home/guzillo/Pictures/Wallpapers/anime-girl-in-the-forest.png"
+    path = "/home/guzillo/Pictures/wallhaven-3lexed.png"
 
     [wallpaper.last]
-    path = "/home/guzillo/Pictures/Wallpapers/anime-girl-in-the-forest.png"
+    path = "/home/guzillo/Pictures/wallhaven-3lexed.png"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/guzillo/Pictures/Wallpapers/anime-girl-in-the-forest.png"
+    path = "/home/guzillo/Pictures/wallhaven-3lexed.png"
 
 [weather]
 refresh_minutes = 15
@@ -154,6 +213,9 @@ drawer = true
 
 [widget.volume]
 show_label = false
+
+[widget.wallhaven]
+type = "noctalia/wallhaven:wallhaven"
 
 [widget.weather]
 show_condition = false
