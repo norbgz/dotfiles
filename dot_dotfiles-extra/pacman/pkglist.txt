@@ -159,6 +159,7 @@ nwg-look
 obs-studio
 obsidian
 opencl-nvidia-580xx
+opencode
 openrgb
 openssh
 os-prober
