@@ -82,7 +82,6 @@ gnome-calculator
 gnome-clocks
 gnome-keyring
 godot
-gpu-screen-recorder
 grex
 grim
 gst-libav
