@@ -115,7 +115,7 @@ packages:
       - imagemagick
       - downgrade
       - mangohud
-
+      - gpu-screen-recorder
       # =========================
       # Shell
       # =========================

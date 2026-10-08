@@ -157,6 +157,9 @@ enable_daemon = true
 [osd.kinds]
 media = false
 
+[plugin_settings."noctalia/wallhaven"]
+download_dir = "/home/guzillo/Pictures/Wallpapers"
+
 [plugins]
 enabled = [ "noctalia/wallhaven" ]
 
@@ -188,13 +191,13 @@ transition_on_startup = false
     interval_seconds = 3600
 
     [wallpaper.default]
-    path = "/home/guzillo/Pictures/wallhaven-3lexed.png"
+    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-3lexed.png"
 
     [wallpaper.last]
-    path = "/home/guzillo/Pictures/wallhaven-3lexed.png"
+    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-3lexed.png"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/guzillo/Pictures/wallhaven-3lexed.png"
+    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-3lexed.png"
 
 [weather]
 refresh_minutes = 15
@@ -207,6 +210,9 @@ album_art_only = true
 
 [widget.network]
 show_label = false
+
+[widget.recorder]
+type = "noctalia/screen_recorder:recorder"
 
 [widget.tray]
 drawer = true
