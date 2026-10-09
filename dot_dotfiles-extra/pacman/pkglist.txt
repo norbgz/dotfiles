@@ -75,7 +75,6 @@ fsarchiver
 fuzzel
 fwupd
 fzf
-ghostty
 git
 github-cli
 glances
