@@ -48,7 +48,7 @@ packages:
       - obs-studio               # Screen recording and streaming
       - isoimagewriter           # Write ISO images to USB drives
       - qbittorrent              # Torrent client
-      - ghostty                  # Terminal emulator
+      - alacritty                  # Terminal emulator
       - spotify-launcher         # Spotify client launcher
       - discord                  # Communication app
       - libreoffice-still        # Office suite
