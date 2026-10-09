@@ -1,0 +1,8 @@
+[window]
+opacity = 0.85
+[general]
+import = [
+    "~/.config/alacritty/themes/noctalia.toml",
+]
+[font]
+normal = { family = "JetBrainsMono Nerd Font Mono" }
