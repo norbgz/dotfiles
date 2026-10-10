@@ -37,7 +37,7 @@ hl.monitor({
 -- Set programs that you use
 local terminal    = "alacritty"
 local fileManager = terminal .. " -e yazi"
-local menu        = "fuzzel"
+local menu        = "noctalia msg panel-open launcher"
 local resource_monitor = terminal .. " -e btop"
 local browser     = "brave-origin"
 

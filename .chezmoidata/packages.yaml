@@ -9,7 +9,7 @@ packages:
       - ddcutil                  # Control monitor brightness via DDC/CI (used by Noctalia)
       - wl-clipboard             # Wayland clipboard tools (wl-copy, wl-paste)
       - cliphist                 # Clipboard history manager for Wayland
-      - yay-bin                  # Aur helper
+      - yay                  # Aur helper
       - bluetui                  # Tui for bluetooth management
       - fwupd                    # update firmware
       - 7zip                     # unzipper
