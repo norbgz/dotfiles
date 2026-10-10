@@ -2,3 +2,4 @@
 herdr = "latest"
 java = "temurin-25"
 maven = "latest"
+uv = "latest"
