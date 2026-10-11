@@ -1,6 +1,5 @@
 7zip
 accountsservice
-alacritty
 alsa-firmware
 alsa-plugins
 alsa-utils
@@ -70,7 +69,6 @@ fastfetch
 ffmpegthumbnailer
 firejail
 flatpak
-foot
 fsarchiver
 fuzzel
 fwupd
@@ -104,6 +102,7 @@ isoimagewriter
 iwd
 jfsutils
 keyd
+kitty
 lazydocker
 lazygit
 less

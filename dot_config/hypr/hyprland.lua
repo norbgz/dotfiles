@@ -35,7 +35,7 @@ hl.monitor({
 ---------------------
 
 -- Set programs that you use
-local terminal    = "alacritty"
+local terminal    = "kitty"
 local fileManager = terminal .. " -e yazi"
 local menu        = "fuzzel"
 local resource_monitor = terminal .. " -e btop"
