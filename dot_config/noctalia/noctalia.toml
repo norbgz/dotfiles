@@ -1,6 +1,6 @@
 [bar.default]
 auto_hide = false
-background_opacity = 1.0
+background_opacity = 0.84999998100101948
 capsule = false
 center = [ "weather", "clock" ]
 contact_shadow = true
@@ -49,6 +49,9 @@ widget_order = []
     visible = true
 
     [desktop_widgets.widget]
+
+[dock]
+background_opacity = 0.84999998100101948
 
 [location]
 auto_locate = true
@@ -154,8 +157,11 @@ temperature_night = 4000
 background_opacity = 1.0
 enable_daemon = true
 
-[osd.kinds]
-media = false
+[osd]
+background_opacity = 0.99999997764825821
+
+    [osd.kinds]
+    media = false
 
 [plugin_settings."noctalia/wallhaven"]
 download_dir = "/home/guzillo/Pictures/Wallpapers"
@@ -180,7 +186,7 @@ source = "builtin"
 wallpaper_scheme = "faithful"
 
     [theme.templates]
-    builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "hyprland", "qt", "starship" ]
+    builtin_ids = [ "alacritty", "btop", "gtk3", "gtk4", "ghostty", "hyprland", "kitty", "qt", "starship" ]
     enable_community_templates = false
 
 [wallpaper]
@@ -191,13 +197,13 @@ transition_on_startup = false
     interval_seconds = 3600
 
     [wallpaper.default]
-    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-3lexed.png"
+    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-v936d8.jpg"
 
     [wallpaper.last]
-    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-3lexed.png"
+    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-v936d8.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-3lexed.png"
+    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-v936d8.jpg"
 
 [weather]
 refresh_minutes = 15
