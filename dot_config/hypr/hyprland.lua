@@ -442,3 +442,18 @@ hl.layer_rule({
 
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
+
+--  Set certain apps as floating
+local floating_apps = {
+  "org.gnome.Calculator",
+}
+
+for _, app in ipairs(floating_apps) do
+  hl.window_rule({
+    name = "float-" .. app,
+    match = {
+      class = app
+    },
+    float = true
+  })
+end
