@@ -4,7 +4,7 @@ packages:
       # =========================
       # System / Wayland
       # =========================
-      - firejail                 # Sandboxing 
+      - firejail                 # Sandboxing
       - rtkit                    # PipeWire: enables realtime audio scheduling
       - ddcutil                  # Control monitor brightness via DDC/CI (used by Noctalia)
       - wl-clipboard             # Wayland clipboard tools (wl-copy, wl-paste)
@@ -23,14 +23,14 @@ packages:
       - nautilus                 # File manager
       - noctalia                 # Desktop shell, widgets and system UI
       - hyprland
-      # - pipewire 
+      # - pipewire
       # - wireplumber             # hyprland list those as screen sharing necessity, although it's probably already installed on arch
       - xdg-desktop-portal-hyprland # let's programcs communicate with hyprland via dbus
       - hyprpolkitagent             # for gui apps to take elevated permissions
       - qt5-wayland
       - qt6-wayland             # just some libraries for qt
       # hyprland requires at least one font like sans-serif, which we already have probaby
-      - grim 
+      - grim
       - slurp # those ase for screenshot, but screensharing hyprland guide recommends it as well
       - wf-recorder # recording utility
       - cliphist # clipbaord history manager
@@ -39,7 +39,7 @@ packages:
       - hypridle #idling
       # - swaylock #lock
       - gnome-keyring # for ssh-agent systemd service
-    
+
       # =========================
       # GUI Applications
       # =========================
@@ -83,7 +83,7 @@ packages:
       - fzf                      # Fuzzy finder
       - bat                      # Modern cat replacement
       - btop                     # System resource monitor
-      - vim                      # Text editor
+      - nvim                      # Text editor
       - zed                      # Another modern vim-based editor
       - fastfetch                # System information tool
       - eza                      # Modern ls replacement
@@ -103,7 +103,7 @@ packages:
       - docker                   # Container platform
       - docker-compose
       # yazi dependicies
-      - ffmpeg 
+      - ffmpeg
       - 7zip
       - jq
       - poppler
@@ -129,7 +129,7 @@ packages:
       # =========================
 
       - ttf-jetbrains-mono-nerd   # Programming font with Nerd Font icons
-    # manually: 
+    # manually:
     # - jetbrains-toolbox
     # - intellij
     # - bibata ice cursor
