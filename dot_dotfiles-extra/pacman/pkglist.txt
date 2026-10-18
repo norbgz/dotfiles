@@ -61,7 +61,6 @@ e2fsprogs
 efibootmgr
 efitools
 ethtool
-ex-vi-compat
 exfatprogs
 eza
 f2fs-tools
@@ -87,6 +86,7 @@ gst-libav
 gst-plugin-pipewire
 gst-plugins-bad
 gst-plugins-ugly
+guvcview
 hdparm
 httpie
 hwdetect
@@ -142,6 +142,7 @@ modemmanager
 mpv
 mtools
 nautilus
+neovim
 netctl
 networkmanager
 networkmanager-openvpn
@@ -222,7 +223,6 @@ unzip
 upower
 usb_modeswitch
 usbutils
-vim
 vlc-plugins-all
 vulkan-icd-loader
 wf-recorder
