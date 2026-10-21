@@ -1,9 +1,9 @@
 [Default Applications]
 image/jpeg=org.gnome.Loupe.desktop
 text/x-maven+xml=nvim.desktop
-text/plain=nvim.desktop
+text/plain=zed.desktop
 x-scheme-handler/jetbrains=jetbrainsd.desktop
-application/json=nvim.desktop
+application/json=dev.zed.Zed.desktop
 image/png=org.gnome.Loupe.desktop
 application/pdf=org.gnome.Papers.desktop
 x-scheme-handler/http=brave-origin.desktop
@@ -19,12 +19,13 @@ application/x-extension-xht=firefox.desktop
 x-scheme-handler/bruno=bruno.desktop
 x-scheme-handler/about=brave-origin.desktop
 x-scheme-handler/unknown=brave-origin.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 
 [Added Associations]
 image/jpeg=org.gnome.Loupe.desktop;
 text/x-maven+xml=nvim.desktop;
-text/plain=nvim.desktop;
-application/json=nvim.desktop;
+text/plain=nvim.desktop;dev.zed.Zed.desktop;
+application/json=nvim.desktop;dev.zed.Zed.desktop;
 application/octet-stream=nvim.desktop;
 image/png=org.gnome.Loupe.desktop;
 application/pdf=org.gnome.Papers.desktop;

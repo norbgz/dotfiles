@@ -39,6 +39,7 @@ chezmoi
 chromium
 chwd
 clamav
+claude-code
 cliphist
 cloc
 cpupower
@@ -88,6 +89,7 @@ gst-plugins-bad
 gst-plugins-ugly
 guvcview
 hdparm
+heroic-games-launcher
 httpie
 hwdetect
 hwinfo

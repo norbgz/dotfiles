@@ -116,6 +116,7 @@ packages:
       - downgrade
       - mangohud
       - opencode
+      - claude-code
       # =========================
       # Shell
       # =========================

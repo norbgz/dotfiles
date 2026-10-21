@@ -7,6 +7,10 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "relative_line_numbers": "enabled",
+  "vim": {
+    "toggle_relative_line_numbers": false
+  },
   "autosave": "off",
   "project_panel": {
     "dock": "right"
