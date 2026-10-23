@@ -2,4 +2,5 @@
 herdr = "latest"
 java = "temurin-25"
 maven = "latest"
+stripe = "latest"
 uv = "latest"

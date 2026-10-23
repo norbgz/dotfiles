@@ -332,8 +332,8 @@ hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "maximized"
 
 -- Groups
 hl.bind(mainMod .. " + G", hl.dsp.group.toggle())
-hl.bind(mainMod .. " + M", hl.dsp.group.next())
-hl.bind(mainMod .. " + N", hl.dsp.group.prev())
+hl.bind(mainMod .. " + period", hl.dsp.group.next())
+hl.bind(mainMod .. " + comma", hl.dsp.group.prev())
 hl.bind(mainMod .. " + CTRL + H", hl.dsp.window.move({into_or_create_group="left"}))
 hl.bind(mainMod .. " + CTRL + J", hl.dsp.window.move({into_or_create_group="down"}))
 hl.bind(mainMod .. " + CTRL + K", hl.dsp.window.move({into_or_create_group="up"}))
