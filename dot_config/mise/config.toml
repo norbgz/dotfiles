@@ -1,4 +1,5 @@
 [tools]
+antigravity-cli = "latest"
 herdr = "latest"
 java = "temurin-25"
 maven = "latest"

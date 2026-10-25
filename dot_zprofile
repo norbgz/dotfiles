@@ -1,4 +1,4 @@
-export EDITOR=zed
+export EDITOR=nvim
 export TERMINAL=kitty
 
 
