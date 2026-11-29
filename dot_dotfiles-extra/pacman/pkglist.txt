@@ -240,6 +240,7 @@ xfsprogs
 xl2tpd
 yay
 yazi
+yt-dlp
 zed
 zoxide
 zsh
