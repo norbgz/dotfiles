@@ -4,6 +4,7 @@ packages:
       # =========================
       # System / Wayland
       # =========================
+      - ventoy-bin               # windows/multi iso installer
       - firejail                 # Sandboxing
       - rtkit                    # PipeWire: enables realtime audio scheduling
       - ddcutil                  # Control monitor brightness via DDC/CI (used by Noctalia)

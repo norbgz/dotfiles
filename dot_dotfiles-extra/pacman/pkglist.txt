@@ -226,6 +226,7 @@ unzip
 upower
 usb_modeswitch
 usbutils
+ventoy-bin
 vlc-plugins-all
 vulkan-icd-loader
 wf-recorder
