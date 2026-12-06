@@ -4,6 +4,7 @@ packages:
       # =========================
       # System / Wayland
       # =========================
+      - satty
       - ventoy-bin               # windows/multi iso installer
       - firejail                 # Sandboxing
       - rtkit                    # PipeWire: enables realtime audio scheduling

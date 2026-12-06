@@ -79,6 +79,7 @@ glances
 gnome-boxes
 gnome-calculator
 gnome-clocks
+gnome-disk-utility
 gnome-keyring
 godot
 grex
@@ -195,6 +196,7 @@ ripgrep
 rsync
 rtkit
 s-nail
+satty
 sg3_utils
 slurp
 smartmontools
