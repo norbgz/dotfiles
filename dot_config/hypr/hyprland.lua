@@ -444,6 +444,31 @@ hl.layer_rule({
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
 
+-- Nicer looking grouped-window tabs (groupbar)
+hl.config({
+    group = {
+        groupbar = {
+            font_family              = "JetBrainsMono Nerd Font",
+            font_size                = 9,
+            height                   = 20,
+            gaps_in                  = 3,
+            gaps_out                 = 3,
+            rounding                 = 5,
+            rounding_power           = 2,
+            round_only_edges         = false,
+            indicator_height         = 2,
+            indicator_gap            = 0,
+            gradients                = true,
+            gradient_rounding        = 5,
+            gradient_rounding_power  = 2,
+            gradient_round_only_edges = false,
+            blur                     = true,
+            render_titles            = true,
+            keep_upper_gap           = true,
+        },
+    },
+})
+
 --  Set certain apps as floating
 local floating_apps = {
   "org.gnome.Calculator",

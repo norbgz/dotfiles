@@ -73,6 +73,7 @@ fsarchiver
 fuzzel
 fwupd
 fzf
+gcc-fortran
 git
 github-cli
 glances
@@ -189,6 +190,7 @@ qbittorrent
 qt5-wayland
 qt6-multimedia-ffmpeg
 qt6-wayland
+r
 realtime-privileges
 rebuild-detector
 reflector
