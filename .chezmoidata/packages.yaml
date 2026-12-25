@@ -119,6 +119,7 @@ packages:
       - mangohud
       - opencode
       - claude-code
+      - pandoc-cli
       # =========================
       # Shell
       # =========================

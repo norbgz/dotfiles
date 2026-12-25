@@ -170,6 +170,7 @@ openrgb-git
 openssh
 os-prober
 pacman-contrib
+pandoc-cli
 papers
 pavucontrol
 perl

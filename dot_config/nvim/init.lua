@@ -1,1 +1,1 @@
-vim.keymap.set('i', 'kj', '<Esc>', { desc = 'Exit insert mode with kj' })
+vim.keymap.set('i', 'jk', '<Esc>', { desc = 'Exit insert mode with kj' })
