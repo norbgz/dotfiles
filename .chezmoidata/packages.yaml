@@ -59,14 +59,11 @@ packages:
       - papers                   # PDF viewer
       - steam                    # Gaming platform
       - openrgb                  # RGB hardware control
-      - obsidian                 # Note taking
-      - drawy                    # Whiteboard
       - gnome-calculator
       - gnome-clocks
       - gnome-boxes              # vms
       - brave-origin-bin
       - godot
-      - solanum                  # pomodoro
 
       # =========================
       # CLI / Development Tools

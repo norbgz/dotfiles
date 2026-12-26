@@ -55,7 +55,6 @@ docker
 docker-compose
 dosfstools
 downgrade
-drawy
 duf
 dust
 e2fsprogs
@@ -163,7 +162,6 @@ nvidia-580xx-settings
 nvidia-580xx-utils
 nwg-look
 obs-studio
-obsidian
 opencl-nvidia-580xx
 opencode
 openrgb-git
@@ -205,7 +203,6 @@ slurp
 smartmontools
 snapper
 sof-firmware
-solanum
 spotify-launcher
 starship
 steam
