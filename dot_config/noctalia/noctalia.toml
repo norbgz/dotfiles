@@ -202,13 +202,13 @@ transition_on_startup = false
     interval_seconds = 3600
 
     [wallpaper.default]
-    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-v936d8.jpg"
+    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-e8px6k.jpg"
 
     [wallpaper.last]
-    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-v936d8.jpg"
+    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-e8px6k.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-v936d8.jpg"
+    path = "/home/guzillo/Pictures/Wallpapers/wallhaven-e8px6k.jpg"
 
 [weather]
 refresh_minutes = 15
