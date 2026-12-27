@@ -320,7 +320,7 @@ hl.bind(mainMod .. " + S", hl.dsp.focus({ workspace = 1}))
 hl.bind(mainMod .. " + ALT + S",     hl.dsp.window.move({ workspace = 1 }))
 
 -- Swap between two windows
-hl.bind(mainMod .. " + slash", hl.dsp.focus({ workspace = "previous" }))
+hl.bind(mainMod .. " + M", hl.dsp.focus({ workspace = "previous" }))
 -- Swap windows position
 hl.bind(mainMod .. " + ALT + h", hl.dsp.window.swap({ direction = "left" }))
 hl.bind(mainMod .. " + ALT + j", hl.dsp.window.swap({ direction = "down" }))
@@ -338,15 +338,15 @@ hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "maximized"
 }))
 
 -- Groups
-hl.bind(mainMod .. " + G", hl.dsp.group.toggle())
-hl.bind(mainMod .. " + period", hl.dsp.group.next())
-hl.bind(mainMod .. " + comma", hl.dsp.group.prev())
-hl.bind(mainMod .. " + CTRL + H", hl.dsp.window.move({into_or_create_group="left"}))
-hl.bind(mainMod .. " + CTRL+ J", hl.dsp.window.move({into_or_create_group="down"}))
-hl.bind(mainMod .. " + CTRL + K", hl.dsp.window.move({into_or_create_group="up"}))
-hl.bind(mainMod .. " + CTRL + l", hl.dsp.window.move({into_or_create_group="right"}))
-hl.bind(mainMod .. " + ALT + G", hl.dsp.window.move({out_of_group=true}))
-hl.bind(mainMod .. " + ALT + CTRL + G", hl.dsp.group.lock())
+-- hl.bind(mainMod .. " + G", hl.dsp.group.toggle())
+-- hl.bind(mainMod .. " + period", hl.dsp.group.next())
+-- hl.bind(mainMod .. " + comma", hl.dsp.group.prev())
+-- hl.bind(mainMod .. " + CTRL + H", hl.dsp.window.move({into_or_create_group="left"}))
+-- hl.bind(mainMod .. " + CTRL+ J", hl.dsp.window.move({into_or_create_group="down"}))
+-- hl.bind(mainMod .. " + CTRL + K", hl.dsp.window.move({into_or_create_group="up"}))
+-- hl.bind(mainMod .. " + CTRL + l", hl.dsp.window.move({into_or_create_group="right"}))
+-- hl.bind(mainMod .. " + ALT + G", hl.dsp.window.move({out_of_group=true}))
+-- hl.bind(mainMod .. " + ALT + CTRL + G", hl.dsp.group.lock())
 
 -- Resizing windows
 --
