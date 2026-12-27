@@ -307,19 +307,25 @@ hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + k",    hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + j",  hl.dsp.focus({ direction = "down" }))
 
--- Switch worksspacepaces with mainMod + [0-9]
--- Move active window to a workspace with mainMod + SHIFT + [0-9]
-for i = 1, 10 do
+-- Switch worksspacepaces with mainMod + [2-9; 0-0]
+-- Move active window to a workspace with mainMod + SHIFT + [2-9; 0-0]
+for i = 2, 10 do
     local key = i % 10 -- 10 maps to key 0
     hl.bind(mainMod .. " + " .. key,             hl.dsp.focus({ workspace = i}))
-    hl.bind(mainMod .. " + SHIFT + " .. key,     hl.dsp.window.move({ workspace = i }))
+    hl.bind(mainMod .. " + ALT + " .. key,     hl.dsp.window.move({ workspace = i }))
 end
 
+-- This is for switching for workspace 1
+hl.bind(mainMod .. " + S", hl.dsp.focus({ workspace = 1}))
+hl.bind(mainMod .. " + ALT + S",     hl.dsp.window.move({ workspace = 1 }))
+
+-- Swap between two windows
+hl.bind(mainMod .. " + slash", hl.dsp.focus({ workspace = "previous" }))
 -- Swap windows position
-hl.bind(mainMod .. " + SHIFT + h", hl.dsp.window.swap({ direction = "left" }))
-hl.bind(mainMod .. " + SHIFT + j", hl.dsp.window.swap({ direction = "down" }))
-hl.bind(mainMod .. " + SHIFT + k", hl.dsp.window.swap({ direction = "up" }))
-hl.bind(mainMod .. " + SHIFT + l", hl.dsp.window.swap({ direction = "right" }))
+hl.bind(mainMod .. " + ALT + h", hl.dsp.window.swap({ direction = "left" }))
+hl.bind(mainMod .. " + ALT + j", hl.dsp.window.swap({ direction = "down" }))
+hl.bind(mainMod .. " + ALT + k", hl.dsp.window.swap({ direction = "up" }))
+hl.bind(mainMod .. " + ALT + l", hl.dsp.window.swap({ direction = "right" }))
 
 -- Fullscreen
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({
@@ -350,8 +356,8 @@ hl.bind(mainMod .. " + SHIFT + minus", hl.dsp.window.resize({ x=0, y=-60, relati
 hl.bind(mainMod .. " + SHIFT +equal", hl.dsp.window.resize({ x=0, y=60, relative=true }))
 
 -- Example special workspace (scratchpad)
-hl.bind(mainMod .. " + S",         hl.dsp.workspace.toggle_special("magic"))
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
+hl.bind(mainMod .. " + period",         hl.dsp.workspace.toggle_special("magic"))
+hl.bind(mainMod .. " + ALT + period", hl.dsp.window.move({ workspace = "special:magic" }))
 
 -- Scroll through existing workspaces with mainMod + scroll
 hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))

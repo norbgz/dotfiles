@@ -68,6 +68,7 @@ packages:
       # =========================
       # CLI / Development Tools
       # =========================
+      - mermaid-cli
       - yt-dlp
       - git                      # Version control system
       - hyperfine                # Command-line benchmarking tool

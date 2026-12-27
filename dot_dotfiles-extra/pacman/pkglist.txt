@@ -138,6 +138,7 @@ mangohud
 matugen
 mdadm
 meld
+mermaid-cli
 mesa-utils
 mise
 mkinitcpio
