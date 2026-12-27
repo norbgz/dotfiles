@@ -342,11 +342,11 @@ hl.bind(mainMod .. " + G", hl.dsp.group.toggle())
 hl.bind(mainMod .. " + period", hl.dsp.group.next())
 hl.bind(mainMod .. " + comma", hl.dsp.group.prev())
 hl.bind(mainMod .. " + CTRL + H", hl.dsp.window.move({into_or_create_group="left"}))
-hl.bind(mainMod .. " + CTRL + J", hl.dsp.window.move({into_or_create_group="down"}))
+hl.bind(mainMod .. " + CTRL+ J", hl.dsp.window.move({into_or_create_group="down"}))
 hl.bind(mainMod .. " + CTRL + K", hl.dsp.window.move({into_or_create_group="up"}))
-hl.bind(mainMod .. " + CTRL + L", hl.dsp.window.move({into_or_create_group="right"}))
-hl.bind(mainMod .. " + CTRL + G", hl.dsp.window.move({out_of_group=true}))
-hl.bind(mainMod .. " + CTRL + L", hl.dsp.group.lock())
+hl.bind(mainMod .. " + CTRL + l", hl.dsp.window.move({into_or_create_group="right"}))
+hl.bind(mainMod .. " + ALT + G", hl.dsp.window.move({out_of_group=true}))
+hl.bind(mainMod .. " + ALT + CTRL + G", hl.dsp.group.lock())
 
 -- Resizing windows
 --
