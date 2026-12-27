@@ -298,7 +298,7 @@ hl.bind(mainMod .. " + P", hl.dsp.exec_cmd('noctalia msg screenshot-region'))
 
 hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd('noctalia msg screenshot-fullscreen'))
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("hyprpicker"))
-hl.bind(mainMod .. " + ALT + L", hl.dsp.exec_cmd("noctalia msg session lock"))
+hl.bind(mainMod .. " + ALT + semicolon", hl.dsp.exec_cmd("noctalia msg session lock"))
 hl.bind(mainMod .. " + CTRL + ALT + K", hl.dsp.exec_cmd("hyprctl kill"))
 
 -- Move focus with mainMod + vim keys
