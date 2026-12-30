@@ -5,6 +5,7 @@ set idearefactormode=keep
 set incsearch
 set timeoutlen=5000
 inoremap jk <Esc>
+inoremap JK <Esc>
 
 " Enabled IdeaVim extensions
 set VimEverywhere
