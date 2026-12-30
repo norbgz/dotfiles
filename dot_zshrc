@@ -5,6 +5,7 @@ SAVEHIST=1000
 setopt autocd
 bindkey -v
 bindkey -M viins 'jk' vi-cmd-mode
+bindkey -M viins 'JK' vi-cmd-mode
 # End of lines configured by zsh-newuser-install
 # The following lines were added by compinstall
 zstyle :compinstall filename '/home/guzillo/.zshrc'
