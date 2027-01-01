@@ -82,6 +82,7 @@ gnome-clocks
 gnome-disk-utility
 gnome-keyring
 godot
+greetd-tuigreet
 grex
 grim
 gst-libav
