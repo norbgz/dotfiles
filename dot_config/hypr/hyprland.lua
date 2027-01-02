@@ -317,7 +317,7 @@ end
 
 -- This is for switching for workspace 1
 hl.bind(mainMod .. " + R", hl.dsp.focus({ workspace = 1}))
-hl.bind(mainMod .. " + ALT + W",     hl.dsp.window.move({ workspace = 1 }))
+hl.bind(mainMod .. " + ALT + R",     hl.dsp.window.move({ workspace = 1 }))
 
 -- Swap between two windows
 hl.bind(mainMod .. " + M", hl.dsp.focus({ workspace = "previous" }))
@@ -338,15 +338,15 @@ hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "maximized"
 }))
 
 -- Groups
--- hl.bind(mainMod .. " + G", hl.dsp.group.toggle())
--- hl.bind(mainMod .. " + period", hl.dsp.group.next())
--- hl.bind(mainMod .. " + comma", hl.dsp.group.prev())
--- hl.bind(mainMod .. " + CTRL + H", hl.dsp.window.move({into_or_create_group="left"}))
--- hl.bind(mainMod .. " + CTRL+ J", hl.dsp.window.move({into_or_create_group="down"}))
--- hl.bind(mainMod .. " + CTRL + K", hl.dsp.window.move({into_or_create_group="up"}))
--- hl.bind(mainMod .. " + CTRL + l", hl.dsp.window.move({into_or_create_group="right"}))
--- hl.bind(mainMod .. " + ALT + G", hl.dsp.window.move({out_of_group=true}))
--- hl.bind(mainMod .. " + ALT + CTRL + G", hl.dsp.group.lock())
+hl.bind(mainMod .. " + G", hl.dsp.group.toggle())
+ hl.bind(mainMod .. " + bracketright", hl.dsp.group.next())
+hl.bind(mainMod .. " + bracketleft", hl.dsp.group.prev())
+hl.bind(mainMod .. " + LEFT", hl.dsp.window.move({into_or_create_group="left"}))
+hl.bind(mainMod .. " + DOWN", hl.dsp.window.move({into_or_create_group="down"}))
+hl.bind(mainMod .. " + UP", hl.dsp.window.move({into_or_create_group="up"}))
+hl.bind(mainMod .. " + RIGHT", hl.dsp.window.move({into_or_create_group="right"}))
+hl.bind(mainMod .. " + CTRL + G", hl.dsp.window.move({out_of_group=true}))
+hl.bind(mainMod .. " + ALT + G", hl.dsp.group.lock())
 
 -- Resizing windows
 --
@@ -450,30 +450,6 @@ hl.layer_rule({
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
 
--- Nicer looking grouped-window tabs (groupbar)
-hl.config({
-    group = {
-        groupbar = {
-            font_family              = "JetBrainsMono Nerd Font",
-            font_size                = 9,
-            height                   = 20,
-            gaps_in                  = 3,
-            gaps_out                 = 3,
-            rounding                 = 5,
-            rounding_power           = 2,
-            round_only_edges         = false,
-            indicator_height         = 2,
-            indicator_gap            = 0,
-            gradients                = true,
-            gradient_rounding        = 5,
-            gradient_rounding_power  = 2,
-            gradient_round_only_edges = false,
-            blur                     = true,
-            render_titles            = true,
-            keep_upper_gap           = true,
-        },
-    },
-})
 
 --  Set certain apps as floating
 local floating_apps = {
